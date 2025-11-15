@@ -1,0 +1,99 @@
+{
+  "id": "endereco-via-cep-selenide",
+  "version": "3.17.0",
+  "name": "EnderecoViaCep Basic Suite",
+  "url": "http://localhost:8081/",
+  "tests": [
+    {
+      "id": "test-1",
+      "name": "Buscar CEP válido e salvar",
+      "commands": [
+        {
+          "id": "c1",
+          "comment": "",
+          "command": "open",
+          "target": "/",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "c2",
+          "comment": "",
+          "command": "click",
+          "target": "css=button#btn-novo-endereco",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "c3",
+          "comment": "",
+          "command": "type",
+          "target": "css=input#cep",
+          "targets": [],
+          "value": "01001-000"
+        },
+        {
+          "id": "c4",
+          "comment": "",
+          "command": "click",
+          "target": "css=button#buscar-cep",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "c5",
+          "comment": "",
+          "command": "pause",
+          "target": "2000",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "c6",
+          "comment": "",
+          "command": "assertText",
+          "target": "css=input#logradouro",
+          "targets": [],
+          "value": "Praça da Sé"
+        },
+        {
+          "id": "c7",
+          "comment": "",
+          "command": "click",
+          "target": "css=button#salvar-endereco",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "c8",
+          "comment": "",
+          "command": "pause",
+          "target": "1000",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "c9",
+          "comment": "",
+          "command": "assertText",
+          "target": "css=div.alert-success",
+          "targets": [],
+          "value": "Endereço salvo com sucesso"
+        }
+      ]
+    }
+  ],
+  "suites": [
+    {
+      "id": "suite-1",
+      "name": "Suite CEP",
+      "persistSession": false,
+      "parallel": false,
+      "timeout": 300,
+      "tests": [
+        "test-1"
+      ]
+    }
+  ],
+  "plugins": []
+}

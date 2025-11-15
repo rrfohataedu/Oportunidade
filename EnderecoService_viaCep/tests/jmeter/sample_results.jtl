@@ -1,0 +1,1001 @@
+timeStamp,elapsed,label,responseCode,success,threadName,bytes,grpThreads,allThreads,Latency,IdleTime
+1762711859526,202,Load Home Page,200,true,Thread Group 1-1,1722,50,50,121,0
+1762711859943,404,Buscar CEP (via buscar-cep),200,true,Thread Group 1-1,1739,50,50,202,0
+1762711860514,88,Load Home Page,200,true,Thread Group 1-1,3790,50,50,52,0
+1762711860918,302,Buscar CEP (via buscar-cep),200,true,Thread Group 1-1,1231,50,50,151,0
+1762711861457,151,Load Home Page,200,true,Thread Group 1-1,4072,50,50,90,0
+1762711861878,457,Buscar CEP (via buscar-cep),200,true,Thread Group 1-1,1557,50,50,228,0
+1762711862460,251,Load Home Page,200,true,Thread Group 1-1,4941,50,50,150,0
+1762711862920,202,Buscar CEP (via buscar-cep),200,true,Thread Group 1-1,1588,50,50,101,0
+1762711863407,240,Load Home Page,200,true,Thread Group 1-1,2409,50,50,144,0
+1762711863836,103,Buscar CEP (via buscar-cep),200,true,Thread Group 1-1,1549,50,50,51,0
+1762711864498,168,Load Home Page,200,true,Thread Group 1-1,2207,50,50,100,0
+1762711864633,521,Buscar CEP (via buscar-cep),200,true,Thread Group 1-1,1640,50,50,260,0
+1762711865458,252,Load Home Page,200,true,Thread Group 1-1,1642,50,50,151,0
+1762711865937,459,Buscar CEP (via buscar-cep),200,true,Thread Group 1-1,2486,50,50,229,0
+1762711866541,133,Load Home Page,200,true,Thread Group 1-1,2456,50,50,79,0
+1762711867009,547,Buscar CEP (via buscar-cep),200,true,Thread Group 1-1,569,50,50,273,0
+1762711867447,223,Load Home Page,200,true,Thread Group 1-1,4940,50,50,133,0
+1762711867693,356,Buscar CEP (via buscar-cep),200,true,Thread Group 1-1,2025,50,50,178,0
+1762711868561,90,Load Home Page,200,true,Thread Group 1-1,4279,50,50,54,0
+1762711868883,116,Buscar CEP (via buscar-cep),200,true,Thread Group 1-1,2267,50,50,58,0
+1762711869536,228,Load Home Page,200,true,Thread Group 2-1,3822,50,50,136,0
+1762711869883,186,Buscar CEP (via buscar-cep),200,true,Thread Group 2-1,980,50,50,93,0
+1762711870378,222,Load Home Page,200,true,Thread Group 2-1,1783,50,50,133,0
+1762711870537,194,Buscar CEP (via buscar-cep),200,true,Thread Group 2-1,1964,50,50,97,0
+1762711871434,131,Load Home Page,200,true,Thread Group 2-1,2794,50,50,78,0
+1762711871699,371,Buscar CEP (via buscar-cep),200,true,Thread Group 2-1,580,50,50,185,0
+1762711872394,272,Load Home Page,200,true,Thread Group 2-1,4557,50,50,163,0
+1762711872815,353,Buscar CEP (via buscar-cep),200,true,Thread Group 2-1,996,50,50,176,0
+1762711873488,303,Load Home Page,200,true,Thread Group 2-1,4822,50,50,181,0
+1762711873664,562,Buscar CEP (via buscar-cep),200,true,Thread Group 2-1,1536,50,50,281,0
+1762711874507,111,Load Home Page,200,true,Thread Group 2-1,4132,50,50,66,0
+1762711874855,458,Buscar CEP (via buscar-cep),200,true,Thread Group 2-1,1279,50,50,229,0
+1762711875492,236,Load Home Page,200,true,Thread Group 2-1,2131,50,50,141,0
+1762711875636,427,Buscar CEP (via buscar-cep),200,true,Thread Group 2-1,2208,50,50,213,0
+1762711876543,136,Load Home Page,200,true,Thread Group 2-1,2846,50,50,81,0
+1762711876662,175,Buscar CEP (via buscar-cep),200,true,Thread Group 2-1,1069,50,50,87,0
+1762711877462,175,Load Home Page,200,true,Thread Group 2-1,2403,50,50,105,0
+1762711877676,193,Buscar CEP (via buscar-cep),200,true,Thread Group 2-1,1342,50,50,96,0
+1762711878509,235,Load Home Page,200,true,Thread Group 2-1,2760,50,50,141,0
+1762711878835,124,Buscar CEP (via buscar-cep),200,true,Thread Group 2-1,909,50,50,62,0
+1762711879478,109,Load Home Page,200,true,Thread Group 3-1,3087,50,50,65,0
+1762711879814,401,Buscar CEP (via buscar-cep),200,true,Thread Group 3-1,2303,50,50,200,0
+1762711880449,122,Load Home Page,200,true,Thread Group 3-1,2801,50,50,73,0
+1762711880800,319,Buscar CEP (via buscar-cep),200,true,Thread Group 3-1,1459,50,50,159,0
+1762711881464,229,Load Home Page,200,true,Thread Group 3-1,4748,50,50,137,0
+1762711881729,475,Buscar CEP (via buscar-cep),200,true,Thread Group 3-1,1515,50,50,237,0
+1762711882409,262,Load Home Page,200,true,Thread Group 3-1,4200,50,50,157,0
+1762711882698,525,Buscar CEP (via buscar-cep),200,true,Thread Group 3-1,706,50,50,262,0
+1762711883407,341,Load Home Page,200,true,Thread Group 3-1,1779,50,50,204,0
+1762711883869,171,Buscar CEP (via buscar-cep),200,true,Thread Group 3-1,500,50,50,85,0
+1762711884365,196,Load Home Page,200,true,Thread Group 3-1,3931,50,50,117,0
+1762711884572,143,Buscar CEP (via buscar-cep),200,true,Thread Group 3-1,1045,50,50,71,0
+1762711885543,345,Load Home Page,200,true,Thread Group 3-1,2051,50,50,207,0
+1762711886017,583,Buscar CEP (via buscar-cep),200,true,Thread Group 3-1,2214,50,50,291,0
+1762711886372,120,Load Home Page,200,true,Thread Group 3-1,3599,50,50,72,0
+1762711886852,520,Buscar CEP (via buscar-cep),200,true,Thread Group 3-1,1281,50,50,260,0
+1762711887465,124,Load Home Page,200,true,Thread Group 3-1,2794,50,50,74,0
+1762711887930,426,Buscar CEP (via buscar-cep),200,true,Thread Group 3-1,787,50,50,213,0
+1762711888511,140,Load Home Page,200,true,Thread Group 3-1,1699,50,50,84,0
+1762711888846,443,Buscar CEP (via buscar-cep),200,true,Thread Group 3-1,1162,50,50,221,0
+1762711889559,101,Load Home Page,200,true,Thread Group 4-1,1570,50,50,60,0
+1762711889980,381,Buscar CEP (via buscar-cep),200,true,Thread Group 4-1,2007,50,50,190,0
+1762711890485,238,Load Home Page,200,true,Thread Group 4-1,2046,50,50,142,0
+1762711890909,412,Buscar CEP (via buscar-cep),200,true,Thread Group 4-1,2190,50,50,206,0
+1762711891420,284,Load Home Page,200,true,Thread Group 4-1,2846,50,50,170,0
+1762711891905,160,Buscar CEP (via buscar-cep),200,true,Thread Group 4-1,936,50,50,80,0
+1762711892378,81,Load Home Page,200,true,Thread Group 4-1,4314,50,50,48,0
+1762711892640,506,Buscar CEP (via buscar-cep),200,true,Thread Group 4-1,2169,50,50,253,0
+1762711893397,261,Load Home Page,200,true,Thread Group 4-1,4124,50,50,156,0
+1762711893686,348,Buscar CEP (via buscar-cep),200,true,Thread Group 4-1,1357,50,50,174,0
+1762711894512,219,Load Home Page,200,true,Thread Group 4-1,4820,50,50,131,0
+1762711894982,390,Buscar CEP (via buscar-cep),200,true,Thread Group 4-1,1116,50,50,195,0
+1762711895533,304,Load Home Page,200,true,Thread Group 4-1,1635,50,50,182,0
+1762711895998,99,Buscar CEP (via buscar-cep),200,true,Thread Group 4-1,1723,50,50,49,0
+1762711896445,295,Load Home Page,200,true,Thread Group 4-1,3378,50,50,177,0
+1762711896774,429,Buscar CEP (via buscar-cep),200,true,Thread Group 4-1,1244,50,50,214,0
+1762711897422,305,Load Home Page,200,true,Thread Group 4-1,4707,50,50,183,0
+1762711897533,576,Buscar CEP (via buscar-cep),200,true,Thread Group 4-1,1108,50,50,288,0
+1762711898374,295,Load Home Page,200,true,Thread Group 4-1,2255,50,50,177,0
+1762711898765,383,Buscar CEP (via buscar-cep),200,true,Thread Group 4-1,1420,50,50,191,0
+1762711899464,194,Load Home Page,200,true,Thread Group 5-1,1979,50,50,116,0
+1762711899589,132,Buscar CEP (via buscar-cep),200,true,Thread Group 5-1,628,50,50,66,0
+1762711900457,204,Load Home Page,200,true,Thread Group 5-1,2484,50,50,122,0
+1762711900927,227,Buscar CEP (via buscar-cep),200,true,Thread Group 5-1,819,50,50,113,0
+1762711901455,271,Load Home Page,200,true,Thread Group 5-1,4420,50,50,162,0
+1762711901629,385,Buscar CEP (via buscar-cep),200,true,Thread Group 5-1,2076,50,50,192,0
+1762711902389,243,Load Home Page,200,true,Thread Group 5-1,3721,50,50,145,0
+1762711902866,305,Buscar CEP (via buscar-cep),200,true,Thread Group 5-1,2257,50,50,152,0
+1762711903500,125,Load Home Page,200,true,Thread Group 5-1,2460,50,50,75,0
+1762711903850,448,Buscar CEP (via buscar-cep),200,true,Thread Group 5-1,2072,50,50,224,0
+1762711904558,229,Load Home Page,200,true,Thread Group 5-1,2933,50,50,137,0
+1762711904709,222,Buscar CEP (via buscar-cep),200,true,Thread Group 5-1,1497,50,50,111,0
+1762711905448,264,Load Home Page,200,true,Thread Group 5-1,4086,50,50,158,0
+1762711905828,312,Buscar CEP (via buscar-cep),200,true,Thread Group 5-1,870,50,50,156,0
+1762711906397,238,Load Home Page,200,true,Thread Group 5-1,2808,50,50,142,0
+1762711906867,216,Buscar CEP (via buscar-cep),200,true,Thread Group 5-1,2230,50,50,108,0
+1762711907449,323,Load Home Page,200,true,Thread Group 5-1,3927,50,50,193,0
+1762711907597,593,Buscar CEP (via buscar-cep),200,true,Thread Group 5-1,1181,50,50,296,0
+1762711908412,230,Load Home Page,200,true,Thread Group 5-1,4220,50,50,138,0
+1762711908664,461,Buscar CEP (via buscar-cep),200,true,Thread Group 5-1,2038,50,50,230,0
+1762711909460,299,Load Home Page,200,true,Thread Group 6-1,4737,50,50,179,0
+1762711909761,457,Buscar CEP (via buscar-cep),200,true,Thread Group 6-1,2053,50,50,228,0
+1762711910528,142,Load Home Page,200,true,Thread Group 6-1,4759,50,50,85,0
+1762711910837,409,Buscar CEP (via buscar-cep),200,true,Thread Group 6-1,1492,50,50,204,0
+1762711911460,250,Load Home Page,200,true,Thread Group 6-1,4367,50,50,150,0
+1762711911728,593,Buscar CEP (via buscar-cep),200,true,Thread Group 6-1,1118,50,50,296,0
+1762711912399,289,Load Home Page,200,true,Thread Group 6-1,1647,50,50,173,0
+1762711912555,102,Buscar CEP (via buscar-cep),200,true,Thread Group 6-1,1419,50,50,51,0
+1762711913413,117,Load Home Page,200,true,Thread Group 6-1,1840,50,50,70,0
+1762711913568,425,Buscar CEP (via buscar-cep),200,true,Thread Group 6-1,1648,50,50,212,0
+1762711914455,111,Load Home Page,200,true,Thread Group 6-1,3026,50,50,66,0
+1762711914781,319,Buscar CEP (via buscar-cep),200,true,Thread Group 6-1,528,50,50,159,0
+1762711915371,164,Load Home Page,200,true,Thread Group 6-1,4301,50,50,98,0
+1762711915563,233,Buscar CEP (via buscar-cep),200,true,Thread Group 6-1,718,50,50,116,0
+1762711916395,104,Load Home Page,200,true,Thread Group 6-1,3328,50,50,62,0
+1762711916534,456,Buscar CEP (via buscar-cep),200,true,Thread Group 6-1,1039,50,50,228,0
+1762711917453,155,Load Home Page,200,true,Thread Group 6-1,3459,50,50,93,0
+1762711917930,227,Buscar CEP (via buscar-cep),200,true,Thread Group 6-1,1639,50,50,113,0
+1762711918389,179,Load Home Page,200,true,Thread Group 6-1,4927,50,50,107,0
+1762711918612,412,Buscar CEP (via buscar-cep),200,true,Thread Group 6-1,1180,50,50,206,0
+1762711919405,201,Load Home Page,200,true,Thread Group 7-1,4187,50,50,120,0
+1762711919891,550,Buscar CEP (via buscar-cep),200,true,Thread Group 7-1,1074,50,50,275,0
+1762711920556,220,Load Home Page,200,true,Thread Group 7-1,4182,50,50,132,0
+1762711920701,119,Buscar CEP (via buscar-cep),200,true,Thread Group 7-1,2239,50,50,59,0
+1762711921393,192,Load Home Page,200,true,Thread Group 7-1,4387,50,50,115,0
+1762711921854,140,Buscar CEP (via buscar-cep),200,true,Thread Group 7-1,1437,50,50,70,0
+1762711922405,212,Load Home Page,200,true,Thread Group 7-1,3271,50,50,127,0
+1762711922563,592,Buscar CEP (via buscar-cep),200,true,Thread Group 7-1,853,50,50,296,0
+1762711923492,105,Load Home Page,200,true,Thread Group 7-1,3362,50,50,63,0
+1762711923810,271,Buscar CEP (via buscar-cep),200,true,Thread Group 7-1,1781,50,50,135,0
+1762711924368,174,Load Home Page,200,true,Thread Group 7-1,2531,50,50,104,0
+1762711924850,225,Buscar CEP (via buscar-cep),200,true,Thread Group 7-1,2369,50,50,112,0
+1762711925413,229,Load Home Page,200,true,Thread Group 7-1,2707,50,50,137,0
+1762711925887,434,Buscar CEP (via buscar-cep),200,true,Thread Group 7-1,1021,50,50,217,0
+1762711926462,335,Load Home Page,200,true,Thread Group 7-1,4179,50,50,201,0
+1762711926727,341,Buscar CEP (via buscar-cep),200,true,Thread Group 7-1,1994,50,50,170,0
+1762711927381,248,Load Home Page,200,true,Thread Group 7-1,4589,50,50,148,0
+1762711927669,163,Buscar CEP (via buscar-cep),200,true,Thread Group 7-1,2185,50,50,81,0
+1762711928558,296,Load Home Page,200,true,Thread Group 7-1,1554,50,50,177,0
+1762711928901,595,Buscar CEP (via buscar-cep),200,true,Thread Group 7-1,2456,50,50,297,0
+1762711929439,186,Load Home Page,200,true,Thread Group 8-1,4069,50,50,111,0
+1762711929693,180,Buscar CEP (via buscar-cep),200,true,Thread Group 8-1,1709,50,50,90,0
+1762711930441,261,Load Home Page,200,true,Thread Group 8-1,1697,50,50,156,0
+1762711930840,556,Buscar CEP (via buscar-cep),200,true,Thread Group 8-1,2351,50,50,278,0
+1762711931399,220,Load Home Page,200,true,Thread Group 8-1,3931,50,50,132,0
+1762711931791,462,Buscar CEP (via buscar-cep),200,true,Thread Group 8-1,1008,50,50,231,0
+1762711932525,88,Load Home Page,200,true,Thread Group 8-1,2880,50,50,52,0
+1762711932678,574,Buscar CEP (via buscar-cep),200,true,Thread Group 8-1,2345,50,50,287,0
+1762711933427,183,Load Home Page,200,true,Thread Group 8-1,3428,50,50,109,0
+1762711933793,532,Buscar CEP (via buscar-cep),200,true,Thread Group 8-1,1703,50,50,266,0
+1762711934441,251,Load Home Page,200,true,Thread Group 8-1,3513,50,50,150,0
+1762711934735,124,Buscar CEP (via buscar-cep),200,true,Thread Group 8-1,1491,50,50,62,0
+1762711935550,205,Load Home Page,200,true,Thread Group 8-1,3946,50,50,123,0
+1762711935838,551,Buscar CEP (via buscar-cep),200,true,Thread Group 8-1,2015,50,50,275,0
+1762711936428,319,Load Home Page,200,true,Thread Group 8-1,4253,50,50,191,0
+1762711936730,508,Buscar CEP (via buscar-cep),200,true,Thread Group 8-1,1470,50,50,254,0
+1762711937443,148,Load Home Page,200,true,Thread Group 8-1,3660,50,50,88,0
+1762711937810,170,Buscar CEP (via buscar-cep),200,true,Thread Group 8-1,685,50,50,85,0
+1762711938485,344,Load Home Page,200,true,Thread Group 8-1,4604,50,50,206,0
+1762711938880,472,Buscar CEP (via buscar-cep),200,true,Thread Group 8-1,1509,50,50,236,0
+1762711939439,162,Load Home Page,200,true,Thread Group 9-1,1846,50,50,97,0
+1762711939595,600,Buscar CEP (via buscar-cep),200,true,Thread Group 9-1,1180,50,50,300,0
+1762711940398,172,Load Home Page,200,true,Thread Group 9-1,4174,50,50,103,0
+1762711940868,415,Buscar CEP (via buscar-cep),200,true,Thread Group 9-1,2198,50,50,207,0
+1762711941440,136,Load Home Page,200,true,Thread Group 9-1,2138,50,50,81,0
+1762711941823,492,Buscar CEP (via buscar-cep),200,true,Thread Group 9-1,2324,50,50,246,0
+1762711942405,190,Load Home Page,200,true,Thread Group 9-1,4360,50,50,114,0
+1762711942846,259,Buscar CEP (via buscar-cep),200,true,Thread Group 9-1,936,50,50,129,0
+1762711943464,251,Load Home Page,200,true,Thread Group 9-1,3183,50,50,150,0
+1762711943916,459,Buscar CEP (via buscar-cep),200,true,Thread Group 9-1,2389,50,50,229,0
+1762711944490,248,Load Home Page,200,true,Thread Group 9-1,2658,50,50,148,0
+1762711944678,398,Buscar CEP (via buscar-cep),200,true,Thread Group 9-1,2298,50,50,199,0
+1762711945369,100,Load Home Page,200,true,Thread Group 9-1,4298,50,50,60,0
+1762711945865,195,Buscar CEP (via buscar-cep),200,true,Thread Group 9-1,770,50,50,97,0
+1762711946496,145,Load Home Page,200,true,Thread Group 9-1,1897,50,50,87,0
+1762711946846,110,Buscar CEP (via buscar-cep),200,true,Thread Group 9-1,547,50,50,55,0
+1762711947490,240,Load Home Page,200,true,Thread Group 9-1,2284,50,50,144,0
+1762711947688,476,Buscar CEP (via buscar-cep),200,true,Thread Group 9-1,1561,50,50,238,0
+1762711948440,144,Load Home Page,200,true,Thread Group 9-1,3408,50,50,86,0
+1762711948927,456,Buscar CEP (via buscar-cep),200,true,Thread Group 9-1,574,50,50,228,0
+1762711949487,222,Load Home Page,200,true,Thread Group 10-1,3825,50,50,133,0
+1762711949869,579,Buscar CEP (via buscar-cep),200,true,Thread Group 10-1,2131,50,50,289,0
+1762711950539,338,Load Home Page,200,true,Thread Group 10-1,4645,50,50,202,0
+1762711950656,484,Buscar CEP (via buscar-cep),200,true,Thread Group 10-1,979,50,50,242,0
+1762711951466,308,Load Home Page,200,true,Thread Group 10-1,1529,50,50,184,0
+1762711951800,138,Buscar CEP (via buscar-cep),200,true,Thread Group 10-1,1963,50,50,69,0
+1762711952445,339,Load Home Page,200,true,Thread Group 10-1,2963,50,50,203,0
+1762711952660,306,Buscar CEP (via buscar-cep),200,true,Thread Group 10-1,2328,50,50,153,0
+1762711953513,130,Load Home Page,200,true,Thread Group 10-1,1779,50,50,78,0
+1762711953687,463,Buscar CEP (via buscar-cep),200,true,Thread Group 10-1,1589,50,50,231,0
+1762711954407,154,Load Home Page,200,true,Thread Group 10-1,1601,50,50,92,0
+1762711954765,530,Buscar CEP (via buscar-cep),200,true,Thread Group 10-1,1197,50,50,265,0
+1762711955432,267,Load Home Page,200,true,Thread Group 10-1,3742,50,50,160,0
+1762711955658,479,Buscar CEP (via buscar-cep),200,true,Thread Group 10-1,1582,50,50,239,0
+1762711956379,239,Load Home Page,200,true,Thread Group 10-1,1518,50,50,143,0
+1762711956683,216,Buscar CEP (via buscar-cep),200,true,Thread Group 10-1,1366,50,50,108,0
+1762711957407,345,Load Home Page,200,true,Thread Group 10-1,1987,50,50,207,0
+1762711957666,407,Buscar CEP (via buscar-cep),200,true,Thread Group 10-1,1820,50,50,203,0
+1762711958512,250,Load Home Page,200,true,Thread Group 10-1,4328,50,50,150,0
+1762711958766,340,Buscar CEP (via buscar-cep),200,true,Thread Group 10-1,1719,50,50,170,0
+1762711959500,344,Load Home Page,200,true,Thread Group 11-1,4286,50,50,206,0
+1762711959729,385,Buscar CEP (via buscar-cep),200,true,Thread Group 11-1,2213,50,50,192,0
+1762711960499,185,Load Home Page,200,true,Thread Group 11-1,1616,50,50,111,0
+1762711960903,269,Buscar CEP (via buscar-cep),200,true,Thread Group 11-1,989,50,50,134,0
+1762711961421,201,Load Home Page,200,true,Thread Group 11-1,4558,50,50,120,0
+1762711961855,520,Buscar CEP (via buscar-cep),200,true,Thread Group 11-1,1502,50,50,260,0
+1762711962560,238,Load Home Page,200,true,Thread Group 11-1,3476,50,50,142,0
+1762711962795,538,Buscar CEP (via buscar-cep),200,true,Thread Group 11-1,1178,50,50,269,0
+1762711963514,157,Load Home Page,200,true,Thread Group 11-1,4729,50,50,94,0
+1762711963664,444,Buscar CEP (via buscar-cep),200,true,Thread Group 11-1,2324,50,50,222,0
+1762711964504,83,Load Home Page,200,true,Thread Group 11-1,3443,50,50,49,0
+1762711964651,292,Buscar CEP (via buscar-cep),200,true,Thread Group 11-1,1703,50,50,146,0
+1762711965368,104,Load Home Page,200,true,Thread Group 11-1,1836,50,50,62,0
+1762711965634,247,Buscar CEP (via buscar-cep),200,true,Thread Group 11-1,725,50,50,123,0
+1762711966440,335,Load Home Page,200,true,Thread Group 11-1,3913,50,50,201,0
+1762711966934,484,Buscar CEP (via buscar-cep),200,true,Thread Group 11-1,527,50,50,242,0
+1762711967365,147,Load Home Page,200,true,Thread Group 11-1,4799,50,50,88,0
+1762711967727,250,Buscar CEP (via buscar-cep),200,true,Thread Group 11-1,2359,50,50,125,0
+1762711968393,255,Load Home Page,200,true,Thread Group 11-1,4749,50,50,153,0
+1762711968541,193,Buscar CEP (via buscar-cep),200,true,Thread Group 11-1,1407,50,50,96,0
+1762711969470,149,Load Home Page,200,true,Thread Group 12-1,2715,50,50,89,0
+1762711969642,111,Buscar CEP (via buscar-cep),200,true,Thread Group 12-1,1487,50,50,55,0
+1762711970504,310,Load Home Page,200,true,Thread Group 12-1,1759,50,50,186,0
+1762711970669,551,Buscar CEP (via buscar-cep),200,true,Thread Group 12-1,695,50,50,275,0
+1762711971537,303,Load Home Page,200,true,Thread Group 12-1,2887,50,50,181,0
+1762711972028,466,Buscar CEP (via buscar-cep),200,true,Thread Group 12-1,1235,50,50,233,0
+1762711972365,238,Load Home Page,200,true,Thread Group 12-1,4531,50,50,142,0
+1762711972542,241,Buscar CEP (via buscar-cep),200,true,Thread Group 12-1,1035,50,50,120,0
+1762711973452,219,Load Home Page,200,true,Thread Group 12-1,4312,50,50,131,0
+1762711973863,523,Buscar CEP (via buscar-cep),200,true,Thread Group 12-1,1332,50,50,261,0
+1762711974515,185,Load Home Page,200,true,Thread Group 12-1,3049,50,50,111,0
+1762711974910,448,Buscar CEP (via buscar-cep),200,true,Thread Group 12-1,2384,50,50,224,0
+1762711975458,214,Load Home Page,200,true,Thread Group 12-1,4567,50,50,128,0
+1762711975869,367,Buscar CEP (via buscar-cep),200,true,Thread Group 12-1,626,50,50,183,0
+1762711976390,97,Load Home Page,200,true,Thread Group 12-1,2399,50,50,58,0
+1762711976747,586,Buscar CEP (via buscar-cep),200,true,Thread Group 12-1,2298,50,50,293,0
+1762711977423,186,Load Home Page,200,true,Thread Group 12-1,1502,50,50,111,0
+1762711977524,407,Buscar CEP (via buscar-cep),200,true,Thread Group 12-1,1459,50,50,203,0
+1762711978406,119,Load Home Page,200,true,Thread Group 12-1,4214,50,50,71,0
+1762711978571,456,Buscar CEP (via buscar-cep),200,true,Thread Group 12-1,1600,50,50,228,0
+1762711979410,260,Load Home Page,200,true,Thread Group 13-1,2823,50,50,156,0
+1762711979836,421,Buscar CEP (via buscar-cep),200,true,Thread Group 13-1,664,50,50,210,0
+1762711980544,267,Load Home Page,200,true,Thread Group 13-1,3141,50,50,160,0
+1762711980857,538,Buscar CEP (via buscar-cep),200,true,Thread Group 13-1,1490,50,50,269,0
+1762711981507,252,Load Home Page,200,true,Thread Group 13-1,2582,50,50,151,0
+1762711981907,387,Buscar CEP (via buscar-cep),200,true,Thread Group 13-1,965,50,50,193,0
+1762711982487,88,Load Home Page,200,true,Thread Group 13-1,4573,50,50,52,0
+1762711982612,356,Buscar CEP (via buscar-cep),200,true,Thread Group 13-1,1154,50,50,178,0
+1762711983518,118,Load Home Page,200,true,Thread Group 13-1,4350,50,50,70,0
+1762711983766,177,Buscar CEP (via buscar-cep),200,true,Thread Group 13-1,1115,50,50,88,0
+1762711984451,218,Load Home Page,200,true,Thread Group 13-1,4491,50,50,130,0
+1762711984914,574,Buscar CEP (via buscar-cep),200,true,Thread Group 13-1,1241,50,50,287,0
+1762711985559,109,Load Home Page,200,true,Thread Group 13-1,4485,50,50,65,0
+1762711986045,528,Buscar CEP (via buscar-cep),200,true,Thread Group 13-1,1873,50,50,264,0
+1762711986470,194,Load Home Page,200,true,Thread Group 13-1,3191,50,50,116,0
+1762711986600,401,Buscar CEP (via buscar-cep),200,true,Thread Group 13-1,1866,50,50,200,0
+1762711987415,276,Load Home Page,200,true,Thread Group 13-1,3734,50,50,165,0
+1762711987855,414,Buscar CEP (via buscar-cep),200,true,Thread Group 13-1,1107,50,50,207,0
+1762711988513,231,Load Home Page,200,true,Thread Group 13-1,2649,50,50,138,0
+1762711988987,166,Buscar CEP (via buscar-cep),200,true,Thread Group 13-1,1754,50,50,83,0
+1762711989534,199,Load Home Page,200,true,Thread Group 14-1,4063,50,50,119,0
+1762711989723,320,Buscar CEP (via buscar-cep),200,true,Thread Group 14-1,948,50,50,160,0
+1762711990521,142,Load Home Page,200,true,Thread Group 14-1,3821,50,50,85,0
+1762711990637,357,Buscar CEP (via buscar-cep),200,true,Thread Group 14-1,1415,50,50,178,0
+1762711991481,104,Load Home Page,200,true,Thread Group 14-1,2752,50,50,62,0
+1762711991879,395,Buscar CEP (via buscar-cep),200,true,Thread Group 14-1,793,50,50,197,0
+1762711992415,157,Load Home Page,200,true,Thread Group 14-1,2136,50,50,94,0
+1762711992566,266,Buscar CEP (via buscar-cep),200,true,Thread Group 14-1,744,50,50,133,0
+1762711993397,176,Load Home Page,200,true,Thread Group 14-1,2801,50,50,105,0
+1762711993790,223,Buscar CEP (via buscar-cep),200,true,Thread Group 14-1,956,50,50,111,0
+1762711994557,154,Load Home Page,200,true,Thread Group 14-1,3326,50,50,92,0
+1762711994734,350,Buscar CEP (via buscar-cep),200,true,Thread Group 14-1,1313,50,50,175,0
+1762711995492,186,Load Home Page,200,true,Thread Group 14-1,3471,50,50,111,0
+1762711995980,166,Buscar CEP (via buscar-cep),200,true,Thread Group 14-1,911,50,50,83,0
+1762711996429,153,Load Home Page,200,true,Thread Group 14-1,3161,50,50,91,0
+1762711996922,545,Buscar CEP (via buscar-cep),200,true,Thread Group 14-1,2095,50,50,272,0
+1762711997490,335,Load Home Page,200,true,Thread Group 14-1,3312,50,50,201,0
+1762711997602,291,Buscar CEP (via buscar-cep),200,true,Thread Group 14-1,2114,50,50,145,0
+1762711998550,301,Load Home Page,200,true,Thread Group 14-1,3020,50,50,180,0
+1762711998870,451,Buscar CEP (via buscar-cep),200,true,Thread Group 14-1,1293,50,50,225,0
+1762711999547,167,Load Home Page,200,true,Thread Group 15-1,4830,50,50,100,0
+1762711999704,435,Buscar CEP (via buscar-cep),200,true,Thread Group 15-1,885,50,50,217,0
+1762712000394,208,Load Home Page,200,true,Thread Group 15-1,4785,50,50,124,0
+1762712000887,156,Buscar CEP (via buscar-cep),200,true,Thread Group 15-1,783,50,50,78,0
+1762712001500,185,Load Home Page,200,true,Thread Group 15-1,3463,50,50,111,0
+1762712001986,155,Buscar CEP (via buscar-cep),200,true,Thread Group 15-1,1378,50,50,77,0
+1762712002494,289,Load Home Page,200,true,Thread Group 15-1,2805,50,50,173,0
+1762712002850,259,Buscar CEP (via buscar-cep),200,true,Thread Group 15-1,1605,50,50,129,0
+1762712003561,254,Load Home Page,200,true,Thread Group 15-1,3773,50,50,152,0
+1762712003938,451,Buscar CEP (via buscar-cep),200,true,Thread Group 15-1,684,50,50,225,0
+1762712004545,344,Load Home Page,200,true,Thread Group 15-1,3047,50,50,206,0
+1762712004767,196,Buscar CEP (via buscar-cep),200,true,Thread Group 15-1,528,50,50,98,0
+1762712005530,95,Load Home Page,200,true,Thread Group 15-1,3759,50,50,57,0
+1762712005678,248,Buscar CEP (via buscar-cep),200,true,Thread Group 15-1,1149,50,50,124,0
+1762712006448,168,Load Home Page,200,true,Thread Group 15-1,2759,50,50,100,0
+1762712006885,220,Buscar CEP (via buscar-cep),200,true,Thread Group 15-1,1582,50,50,110,0
+1762712007421,202,Load Home Page,200,true,Thread Group 15-1,1749,50,50,121,0
+1762712007853,292,Buscar CEP (via buscar-cep),200,true,Thread Group 15-1,2468,50,50,146,0
+1762712008504,230,Load Home Page,200,true,Thread Group 15-1,3844,50,50,138,0
+1762712008758,521,Buscar CEP (via buscar-cep),200,true,Thread Group 15-1,762,50,50,260,0
+1762712009374,149,Load Home Page,200,true,Thread Group 16-1,1612,50,50,89,0
+1762712009856,281,Buscar CEP (via buscar-cep),200,true,Thread Group 16-1,552,50,50,140,0
+1762712010533,297,Load Home Page,200,true,Thread Group 16-1,1626,50,50,178,0
+1762712010641,559,Buscar CEP (via buscar-cep),200,true,Thread Group 16-1,1790,50,50,279,0
+1762712011407,317,Load Home Page,200,true,Thread Group 16-1,1701,50,50,190,0
+1762712011612,147,Buscar CEP (via buscar-cep),200,true,Thread Group 16-1,1418,50,50,73,0
+1762712012455,335,Load Home Page,200,true,Thread Group 16-1,2300,50,50,201,0
+1762712012917,135,Buscar CEP (via buscar-cep),200,true,Thread Group 16-1,1412,50,50,67,0
+1762712013374,230,Load Home Page,200,true,Thread Group 16-1,3746,50,50,138,0
+1762712013585,273,Buscar CEP (via buscar-cep),200,true,Thread Group 16-1,542,50,50,136,0
+1762712014463,193,Load Home Page,200,true,Thread Group 16-1,2738,50,50,115,0
+1762712014645,193,Buscar CEP (via buscar-cep),200,true,Thread Group 16-1,865,50,50,96,0
+1762712015520,189,Load Home Page,200,true,Thread Group 16-1,3162,50,50,113,0
+1762712015912,349,Buscar CEP (via buscar-cep),200,true,Thread Group 16-1,1436,50,50,174,0
+1762712016493,222,Load Home Page,200,true,Thread Group 16-1,4178,50,50,133,0
+1762712016796,137,Buscar CEP (via buscar-cep),200,true,Thread Group 16-1,902,50,50,68,0
+1762712017463,160,Load Home Page,200,true,Thread Group 16-1,2159,50,50,96,0
+1762712017869,403,Buscar CEP (via buscar-cep),200,true,Thread Group 16-1,1927,50,50,201,0
+1762712018364,340,Load Home Page,200,true,Thread Group 16-1,4836,50,50,204,0
+1762712018823,450,Buscar CEP (via buscar-cep),200,true,Thread Group 16-1,587,50,50,225,0
+1762712019443,268,Load Home Page,200,true,Thread Group 17-1,2813,50,50,160,0
+1762712019747,236,Buscar CEP (via buscar-cep),200,true,Thread Group 17-1,1147,50,50,118,0
+1762712020436,87,Load Home Page,200,true,Thread Group 17-1,4069,50,50,52,0
+1762712020676,103,Buscar CEP (via buscar-cep),200,true,Thread Group 17-1,2460,50,50,51,0
+1762712021445,283,Load Home Page,200,true,Thread Group 17-1,1948,50,50,169,0
+1762712021713,124,Buscar CEP (via buscar-cep),200,true,Thread Group 17-1,1217,50,50,62,0
+1762712022455,141,Load Home Page,200,true,Thread Group 17-1,4645,50,50,84,0
+1762712022624,166,Buscar CEP (via buscar-cep),200,true,Thread Group 17-1,2236,50,50,83,0
+1762712023550,205,Load Home Page,200,true,Thread Group 17-1,3340,50,50,123,0
+1762712023800,111,Buscar CEP (via buscar-cep),200,true,Thread Group 17-1,2334,50,50,55,0
+1762712024411,147,Load Home Page,200,true,Thread Group 17-1,2637,50,50,88,0
+1762712024581,537,Buscar CEP (via buscar-cep),200,true,Thread Group 17-1,1999,50,50,268,0
+1762712025490,138,Load Home Page,200,true,Thread Group 17-1,2278,50,50,82,0
+1762712025950,574,Buscar CEP (via buscar-cep),200,true,Thread Group 17-1,1251,50,50,287,0
+1762712026431,199,Load Home Page,200,true,Thread Group 17-1,3245,50,50,119,0
+1762712026733,174,Buscar CEP (via buscar-cep),200,true,Thread Group 17-1,1400,50,50,87,0
+1762712027407,161,Load Home Page,200,true,Thread Group 17-1,4073,50,50,96,0
+1762712027524,507,Buscar CEP (via buscar-cep),200,true,Thread Group 17-1,2460,50,50,253,0
+1762712028468,190,Load Home Page,200,true,Thread Group 17-1,1997,50,50,114,0
+1762712028743,395,Buscar CEP (via buscar-cep),200,true,Thread Group 17-1,2178,50,50,197,0
+1762712029375,203,Load Home Page,200,true,Thread Group 18-1,2171,50,50,121,0
+1762712029496,148,Buscar CEP (via buscar-cep),200,true,Thread Group 18-1,679,50,50,74,0
+1762712030526,269,Load Home Page,200,true,Thread Group 18-1,3976,50,50,161,0
+1762712030792,349,Buscar CEP (via buscar-cep),200,true,Thread Group 18-1,1204,50,50,174,0
+1762712031454,85,Load Home Page,200,true,Thread Group 18-1,1522,50,50,51,0
+1762712031877,573,Buscar CEP (via buscar-cep),200,true,Thread Group 18-1,2048,50,50,286,0
+1762712032409,104,Load Home Page,200,true,Thread Group 18-1,2598,50,50,62,0
+1762712032845,247,Buscar CEP (via buscar-cep),200,true,Thread Group 18-1,2025,50,50,123,0
+1762712033500,223,Load Home Page,200,true,Thread Group 18-1,4494,50,50,133,0
+1762712033948,374,Buscar CEP (via buscar-cep),200,true,Thread Group 18-1,1414,50,50,187,0
+1762712034416,273,Load Home Page,200,true,Thread Group 18-1,3406,50,50,163,0
+1762712034524,586,Buscar CEP (via buscar-cep),200,true,Thread Group 18-1,2288,50,50,293,0
+1762712035470,273,Load Home Page,200,true,Thread Group 18-1,2947,50,50,163,0
+1762712035751,293,Buscar CEP (via buscar-cep),200,true,Thread Group 18-1,2081,50,50,146,0
+1762712036516,128,Load Home Page,200,true,Thread Group 18-1,2366,50,50,76,0
+1762712036709,466,Buscar CEP (via buscar-cep),200,true,Thread Group 18-1,1975,50,50,233,0
+1762712037546,270,Load Home Page,200,true,Thread Group 18-1,2333,50,50,162,0
+1762712037786,502,Buscar CEP (via buscar-cep),200,true,Thread Group 18-1,1850,50,50,251,0
+1762712038514,205,Load Home Page,200,true,Thread Group 18-1,2399,50,50,123,0
+1762712038668,307,Buscar CEP (via buscar-cep),200,true,Thread Group 18-1,771,50,50,153,0
+1762712039426,330,Load Home Page,200,true,Thread Group 19-1,3070,50,50,198,0
+1762712039587,137,Buscar CEP (via buscar-cep),200,true,Thread Group 19-1,1364,50,50,68,0
+1762712040532,144,Load Home Page,200,true,Thread Group 19-1,4631,50,50,86,0
+1762712040895,494,Buscar CEP (via buscar-cep),200,true,Thread Group 19-1,1328,50,50,247,0
+1762712041388,314,Load Home Page,200,true,Thread Group 19-1,2860,50,50,188,0
+1762712041683,149,Buscar CEP (via buscar-cep),200,true,Thread Group 19-1,1022,50,50,74,0
+1762712042440,331,Load Home Page,200,true,Thread Group 19-1,4268,50,50,198,0
+1762712042934,531,Buscar CEP (via buscar-cep),200,true,Thread Group 19-1,2285,50,50,265,0
+1762712043512,264,Load Home Page,200,true,Thread Group 19-1,2741,50,50,158,0
+1762712043805,503,Buscar CEP (via buscar-cep),200,true,Thread Group 19-1,1042,50,50,251,0
+1762712044410,348,Load Home Page,200,true,Thread Group 19-1,3117,50,50,208,0
+1762712044559,384,Buscar CEP (via buscar-cep),200,true,Thread Group 19-1,1899,50,50,192,0
+1762712045549,345,Load Home Page,200,true,Thread Group 19-1,1912,50,50,207,0
+1762712045813,220,Buscar CEP (via buscar-cep),200,true,Thread Group 19-1,1247,50,50,110,0
+1762712046456,281,Load Home Page,200,true,Thread Group 19-1,3122,50,50,168,0
+1762712046914,436,Buscar CEP (via buscar-cep),200,true,Thread Group 19-1,1130,50,50,218,0
+1762712047555,81,Load Home Page,200,true,Thread Group 19-1,1729,50,50,48,0
+1762712047910,149,Buscar CEP (via buscar-cep),200,true,Thread Group 19-1,1559,50,50,74,0
+1762712048458,294,Load Home Page,200,true,Thread Group 19-1,3545,50,50,176,0
+1762712048857,476,Buscar CEP (via buscar-cep),200,true,Thread Group 19-1,1006,50,50,238,0
+1762712049456,103,Load Home Page,200,true,Thread Group 20-1,1689,50,50,61,0
+1762712049878,377,Buscar CEP (via buscar-cep),200,true,Thread Group 20-1,2074,50,50,188,0
+1762712050521,284,Load Home Page,200,true,Thread Group 20-1,3903,50,50,170,0
+1762712050879,419,Buscar CEP (via buscar-cep),200,true,Thread Group 20-1,619,50,50,209,0
+1762712051535,146,Load Home Page,200,true,Thread Group 20-1,4838,50,50,87,0
+1762712051798,516,Buscar CEP (via buscar-cep),200,true,Thread Group 20-1,1553,50,50,258,0
+1762712052447,171,Load Home Page,200,true,Thread Group 20-1,4119,50,50,102,0
+1762712052590,114,Buscar CEP (via buscar-cep),200,true,Thread Group 20-1,663,50,50,57,0
+1762712053439,249,Load Home Page,200,true,Thread Group 20-1,4065,50,50,149,0
+1762712053566,403,Buscar CEP (via buscar-cep),200,true,Thread Group 20-1,1051,50,50,201,0
+1762712054455,230,Load Home Page,200,true,Thread Group 20-1,1958,50,50,138,0
+1762712054923,298,Buscar CEP (via buscar-cep),200,true,Thread Group 20-1,1166,50,50,149,0
+1762712055389,199,Load Home Page,200,true,Thread Group 20-1,3024,50,50,119,0
+1762712055549,522,Buscar CEP (via buscar-cep),200,true,Thread Group 20-1,2444,50,50,261,0
+1762712056409,350,Load Home Page,200,true,Thread Group 20-1,4814,50,50,210,0
+1762712056851,277,Buscar CEP (via buscar-cep),200,true,Thread Group 20-1,1906,50,50,138,0
+1762712057400,114,Load Home Page,200,true,Thread Group 20-1,1611,50,50,68,0
+1762712057813,476,Buscar CEP (via buscar-cep),200,true,Thread Group 20-1,621,50,50,238,0
+1762712058493,279,Load Home Page,200,true,Thread Group 20-1,3358,50,50,167,0
+1762712058627,418,Buscar CEP (via buscar-cep),200,true,Thread Group 20-1,1485,50,50,209,0
+1762712059491,271,Load Home Page,200,true,Thread Group 21-1,3743,50,50,162,0
+1762712059947,367,Buscar CEP (via buscar-cep),200,true,Thread Group 21-1,768,50,50,183,0
+1762712060500,296,Load Home Page,200,true,Thread Group 21-1,3240,50,50,177,0
+1762712060641,358,Buscar CEP (via buscar-cep),200,true,Thread Group 21-1,1103,50,50,179,0
+1762712061541,224,Load Home Page,200,true,Thread Group 21-1,4574,50,50,134,0
+1762712061996,566,Buscar CEP (via buscar-cep),200,true,Thread Group 21-1,1039,50,50,283,0
+1762712062511,314,Load Home Page,200,true,Thread Group 21-1,4638,50,50,188,0
+1762712062682,333,Buscar CEP (via buscar-cep),200,true,Thread Group 21-1,837,50,50,166,0
+1762712063424,266,Load Home Page,200,true,Thread Group 21-1,2317,50,50,159,0
+1762712063681,200,Buscar CEP (via buscar-cep),200,true,Thread Group 21-1,2393,50,50,100,0
+1762712064545,182,Load Home Page,200,true,Thread Group 21-1,1941,50,50,109,0
+1762712064951,137,Buscar CEP (via buscar-cep),200,true,Thread Group 21-1,2068,50,50,68,0
+1762712065365,216,Load Home Page,200,true,Thread Group 21-1,4094,50,50,129,0
+1762712065699,593,Buscar CEP (via buscar-cep),200,true,Thread Group 21-1,1042,50,50,296,0
+1762712066364,145,Load Home Page,200,true,Thread Group 21-1,2268,50,50,87,0
+1762712066722,362,Buscar CEP (via buscar-cep),200,true,Thread Group 21-1,742,50,50,181,0
+1762712067418,242,Load Home Page,200,true,Thread Group 21-1,3235,50,50,145,0
+1762712067652,423,Buscar CEP (via buscar-cep),200,true,Thread Group 21-1,2168,50,50,211,0
+1762712068428,296,Load Home Page,200,true,Thread Group 21-1,3828,50,50,177,0
+1762712068617,228,Buscar CEP (via buscar-cep),200,true,Thread Group 21-1,1950,50,50,114,0
+1762712069558,83,Load Home Page,200,true,Thread Group 22-1,3911,50,50,49,0
+1762712069663,249,Buscar CEP (via buscar-cep),200,true,Thread Group 22-1,1302,50,50,124,0
+1762712070471,261,Load Home Page,200,true,Thread Group 22-1,3629,50,50,156,0
+1762712070647,268,Buscar CEP (via buscar-cep),200,true,Thread Group 22-1,2373,50,50,134,0
+1762712071471,172,Load Home Page,200,true,Thread Group 22-1,3147,50,50,103,0
+1762712071579,394,Buscar CEP (via buscar-cep),200,true,Thread Group 22-1,1998,50,50,197,0
+1762712072388,303,Load Home Page,200,true,Thread Group 22-1,3559,50,50,181,0
+1762712072510,560,Buscar CEP (via buscar-cep),200,true,Thread Group 22-1,1561,50,50,280,0
+1762712073442,141,Load Home Page,200,true,Thread Group 22-1,3239,50,50,84,0
+1762712073778,532,Buscar CEP (via buscar-cep),200,true,Thread Group 22-1,797,50,50,266,0
+1762712074409,289,Load Home Page,200,true,Thread Group 22-1,4597,50,50,173,0
+1762712074564,365,Buscar CEP (via buscar-cep),200,true,Thread Group 22-1,564,50,50,182,0
+1762712075411,128,Load Home Page,200,true,Thread Group 22-1,3484,50,50,76,0
+1762712075541,536,Buscar CEP (via buscar-cep),200,true,Thread Group 22-1,1869,50,50,268,0
+1762712076533,318,Load Home Page,200,true,Thread Group 22-1,4716,50,50,190,0
+1762712076710,106,Buscar CEP (via buscar-cep),200,true,Thread Group 22-1,932,50,50,53,0
+1762712077514,346,Load Home Page,200,true,Thread Group 22-1,1884,50,50,207,0
+1762712077871,380,Buscar CEP (via buscar-cep),200,true,Thread Group 22-1,1604,50,50,190,0
+1762712078424,118,Load Home Page,200,true,Thread Group 22-1,2815,50,50,70,0
+1762712078535,394,Buscar CEP (via buscar-cep),200,true,Thread Group 22-1,2187,50,50,197,0
+1762712079437,125,Load Home Page,200,true,Thread Group 23-1,2995,50,50,75,0
+1762712079906,334,Buscar CEP (via buscar-cep),200,true,Thread Group 23-1,1905,50,50,167,0
+1762712080442,320,Load Home Page,200,true,Thread Group 23-1,3460,50,50,192,0
+1762712080603,264,Buscar CEP (via buscar-cep),200,true,Thread Group 23-1,2212,50,50,132,0
+1762712081496,82,Load Home Page,200,true,Thread Group 23-1,3093,50,50,49,0
+1762712081720,408,Buscar CEP (via buscar-cep),200,true,Thread Group 23-1,2384,50,50,204,0
+1762712082529,130,Load Home Page,200,true,Thread Group 23-1,2020,50,50,78,0
+1762712082755,153,Buscar CEP (via buscar-cep),200,true,Thread Group 23-1,1832,50,50,76,0
+1762712083425,324,Load Home Page,200,true,Thread Group 23-1,4653,50,50,194,0
+1762712083629,224,Buscar CEP (via buscar-cep),200,true,Thread Group 23-1,1740,50,50,112,0
+1762712084393,263,Load Home Page,200,true,Thread Group 23-1,4595,50,50,157,0
+1762712084722,383,Buscar CEP (via buscar-cep),200,true,Thread Group 23-1,2263,50,50,191,0
+1762712085499,314,Load Home Page,200,true,Thread Group 23-1,4358,50,50,188,0
+1762712085823,205,Buscar CEP (via buscar-cep),200,true,Thread Group 23-1,1399,50,50,102,0
+1762712086459,89,Load Home Page,200,true,Thread Group 23-1,2880,50,50,53,0
+1762712086805,218,Buscar CEP (via buscar-cep),200,true,Thread Group 23-1,2230,50,50,109,0
+1762712087411,320,Load Home Page,200,true,Thread Group 23-1,4562,50,50,192,0
+1762712087791,175,Buscar CEP (via buscar-cep),200,true,Thread Group 23-1,2481,50,50,87,0
+1762712088462,135,Load Home Page,200,true,Thread Group 23-1,3350,50,50,81,0
+1762712088694,586,Buscar CEP (via buscar-cep),200,true,Thread Group 23-1,1509,50,50,293,0
+1762712089545,148,Load Home Page,200,true,Thread Group 24-1,3027,50,50,88,0
+1762712089781,458,Buscar CEP (via buscar-cep),200,true,Thread Group 24-1,962,50,50,229,0
+1762712090401,161,Load Home Page,200,true,Thread Group 24-1,1789,50,50,96,0
+1762712090802,582,Buscar CEP (via buscar-cep),200,true,Thread Group 24-1,1517,50,50,291,0
+1762712091552,142,Load Home Page,200,true,Thread Group 24-1,3748,50,50,85,0
+1762712092049,576,Buscar CEP (via buscar-cep),200,true,Thread Group 24-1,865,50,50,288,0
+1762712092561,325,Load Home Page,200,true,Thread Group 24-1,3577,50,50,195,0
+1762712092711,484,Buscar CEP (via buscar-cep),200,true,Thread Group 24-1,1864,50,50,242,0
+1762712093550,292,Load Home Page,200,true,Thread Group 24-1,3249,50,50,175,0
+1762712093885,339,Buscar CEP (via buscar-cep),200,true,Thread Group 24-1,1937,50,50,169,0
+1762712094504,231,Load Home Page,200,true,Thread Group 24-1,2879,50,50,138,0
+1762712094977,295,Buscar CEP (via buscar-cep),200,true,Thread Group 24-1,1402,50,50,147,0
+1762712095364,87,Load Home Page,200,true,Thread Group 24-1,3966,50,50,52,0
+1762712095615,116,Buscar CEP (via buscar-cep),200,true,Thread Group 24-1,2293,50,50,58,0
+1762712096413,249,Load Home Page,200,true,Thread Group 24-1,3359,50,50,149,0
+1762712096603,132,Buscar CEP (via buscar-cep),200,true,Thread Group 24-1,1704,50,50,66,0
+1762712097496,117,Load Home Page,200,true,Thread Group 24-1,4282,50,50,70,0
+1762712097782,483,Buscar CEP (via buscar-cep),200,true,Thread Group 24-1,1534,50,50,241,0
+1762712098459,290,Load Home Page,200,true,Thread Group 24-1,4022,50,50,174,0
+1762712098920,585,Buscar CEP (via buscar-cep),200,true,Thread Group 24-1,1050,50,50,292,0
+1762712099478,192,Load Home Page,200,true,Thread Group 25-1,4347,50,50,115,0
+1762712099919,291,Buscar CEP (via buscar-cep),200,true,Thread Group 25-1,2010,50,50,145,0
+1762712100460,164,Load Home Page,200,true,Thread Group 25-1,4828,50,50,98,0
+1762712100744,580,Buscar CEP (via buscar-cep),200,true,Thread Group 25-1,2432,50,50,290,0
+1762712101377,316,Load Home Page,200,true,Thread Group 25-1,3723,50,50,189,0
+1762712101619,112,Buscar CEP (via buscar-cep),200,true,Thread Group 25-1,1139,50,50,56,0
+1762712102493,119,Load Home Page,200,true,Thread Group 25-1,2932,50,50,71,0
+1762712102701,135,Buscar CEP (via buscar-cep),200,true,Thread Group 25-1,785,50,50,67,0
+1762712103540,193,Load Home Page,200,true,Thread Group 25-1,3299,50,50,115,0
+1762712103778,496,Buscar CEP (via buscar-cep),200,true,Thread Group 25-1,1446,50,50,248,0
+1762712104445,97,Load Home Page,200,true,Thread Group 25-1,1604,50,50,58,0
+1762712104934,242,Buscar CEP (via buscar-cep),200,true,Thread Group 25-1,1432,50,50,121,0
+1762712105416,215,Load Home Page,200,true,Thread Group 25-1,2734,50,50,129,0
+1762712105902,462,Buscar CEP (via buscar-cep),200,true,Thread Group 25-1,1634,50,50,231,0
+1762712106397,176,Load Home Page,200,true,Thread Group 25-1,3109,50,50,105,0
+1762712106805,593,Buscar CEP (via buscar-cep),200,true,Thread Group 25-1,836,50,50,296,0
+1762712107560,181,Load Home Page,200,true,Thread Group 25-1,3775,50,50,108,0
+1762712107765,219,Buscar CEP (via buscar-cep),200,true,Thread Group 25-1,2100,50,50,109,0
+1762712108534,186,Load Home Page,200,true,Thread Group 25-1,2673,50,50,111,0
+1762712108728,534,Buscar CEP (via buscar-cep),200,true,Thread Group 25-1,2114,50,50,267,0
+1762712109455,115,Load Home Page,200,true,Thread Group 26-1,3512,50,50,69,0
+1762712109679,351,Buscar CEP (via buscar-cep),200,true,Thread Group 26-1,1173,50,50,175,0
+1762712110433,133,Load Home Page,200,true,Thread Group 26-1,3065,50,50,79,0
+1762712110849,600,Buscar CEP (via buscar-cep),200,true,Thread Group 26-1,886,50,50,300,0
+1762712111533,98,Load Home Page,200,true,Thread Group 26-1,4212,50,50,58,0
+1762712111797,437,Buscar CEP (via buscar-cep),200,true,Thread Group 26-1,1036,50,50,218,0
+1762712112389,319,Load Home Page,200,true,Thread Group 26-1,2114,50,50,191,0
+1762712112745,217,Buscar CEP (via buscar-cep),200,true,Thread Group 26-1,1408,50,50,108,0
+1762712113551,149,Load Home Page,200,true,Thread Group 26-1,3786,50,50,89,0
+1762712113664,294,Buscar CEP (via buscar-cep),200,true,Thread Group 26-1,2073,50,50,147,0
+1762712114498,94,Load Home Page,200,true,Thread Group 26-1,1956,50,50,56,0
+1762712114775,228,Buscar CEP (via buscar-cep),200,true,Thread Group 26-1,2086,50,50,114,0
+1762712115497,343,Load Home Page,200,true,Thread Group 26-1,3332,50,50,205,0
+1762712115758,519,Buscar CEP (via buscar-cep),200,true,Thread Group 26-1,2107,50,50,259,0
+1762712116497,256,Load Home Page,200,true,Thread Group 26-1,1992,50,50,153,0
+1762712116919,96,Buscar CEP (via buscar-cep),200,true,Thread Group 26-1,589,50,50,48,0
+1762712117560,163,Load Home Page,200,true,Thread Group 26-1,2993,50,50,97,0
+1762712117950,514,Buscar CEP (via buscar-cep),200,true,Thread Group 26-1,1783,50,50,257,0
+1762712118561,165,Load Home Page,200,true,Thread Group 26-1,4781,50,50,99,0
+1762712118816,543,Buscar CEP (via buscar-cep),200,true,Thread Group 26-1,744,50,50,271,0
+1762712119561,238,Load Home Page,200,true,Thread Group 27-1,4419,50,50,142,0
+1762712119807,555,Buscar CEP (via buscar-cep),200,true,Thread Group 27-1,1721,50,50,277,0
+1762712120418,90,Load Home Page,200,true,Thread Group 27-1,2895,50,50,54,0
+1762712120589,487,Buscar CEP (via buscar-cep),200,true,Thread Group 27-1,2492,50,50,243,0
+1762712121426,270,Load Home Page,200,true,Thread Group 27-1,4780,50,50,162,0
+1762712121532,457,Buscar CEP (via buscar-cep),200,true,Thread Group 27-1,588,50,50,228,0
+1762712122438,337,Load Home Page,200,true,Thread Group 27-1,1672,50,50,202,0
+1762712122912,406,Buscar CEP (via buscar-cep),200,true,Thread Group 27-1,1252,50,50,203,0
+1762712123514,117,Load Home Page,200,true,Thread Group 27-1,2711,50,50,70,0
+1762712123987,202,Buscar CEP (via buscar-cep),200,true,Thread Group 27-1,890,50,50,101,0
+1762712124456,86,Load Home Page,200,true,Thread Group 27-1,2860,50,50,51,0
+1762712124865,499,Buscar CEP (via buscar-cep),200,true,Thread Group 27-1,1060,50,50,249,0
+1762712125554,195,Load Home Page,200,true,Thread Group 27-1,3577,50,50,117,0
+1762712125924,321,Buscar CEP (via buscar-cep),200,true,Thread Group 27-1,1706,50,50,160,0
+1762712126536,106,Load Home Page,200,true,Thread Group 27-1,2483,50,50,63,0
+1762712126898,331,Buscar CEP (via buscar-cep),200,true,Thread Group 27-1,1871,50,50,165,0
+1762712127503,227,Load Home Page,200,true,Thread Group 27-1,3511,50,50,136,0
+1762712127822,511,Buscar CEP (via buscar-cep),200,true,Thread Group 27-1,2210,50,50,255,0
+1762712128499,293,Load Home Page,200,true,Thread Group 27-1,1627,50,50,175,0
+1762712128866,233,Buscar CEP (via buscar-cep),200,true,Thread Group 27-1,1325,50,50,116,0
+1762712129419,125,Load Home Page,200,true,Thread Group 28-1,4677,50,50,75,0
+1762712129816,197,Buscar CEP (via buscar-cep),200,true,Thread Group 28-1,1878,50,50,98,0
+1762712130394,162,Load Home Page,200,true,Thread Group 28-1,2509,50,50,97,0
+1762712130765,113,Buscar CEP (via buscar-cep),200,true,Thread Group 28-1,2260,50,50,56,0
+1762712131512,272,Load Home Page,200,true,Thread Group 28-1,4336,50,50,163,0
+1762712131836,440,Buscar CEP (via buscar-cep),200,true,Thread Group 28-1,599,50,50,220,0
+1762712132543,194,Load Home Page,200,true,Thread Group 28-1,2965,50,50,116,0
+1762712132856,350,Buscar CEP (via buscar-cep),200,true,Thread Group 28-1,1159,50,50,175,0
+1762712133557,158,Load Home Page,200,true,Thread Group 28-1,3698,50,50,94,0
+1762712133977,301,Buscar CEP (via buscar-cep),200,true,Thread Group 28-1,556,50,50,150,0
+1762712134548,335,Load Home Page,200,true,Thread Group 28-1,2894,50,50,201,0
+1762712134887,493,Buscar CEP (via buscar-cep),200,true,Thread Group 28-1,816,50,50,246,0
+1762712135426,333,Load Home Page,200,true,Thread Group 28-1,4622,50,50,199,0
+1762712135540,564,Buscar CEP (via buscar-cep),200,true,Thread Group 28-1,910,50,50,282,0
+1762712136512,229,Load Home Page,200,true,Thread Group 28-1,3606,50,50,137,0
+1762712136878,324,Buscar CEP (via buscar-cep),200,true,Thread Group 28-1,2108,50,50,162,0
+1762712137501,151,Load Home Page,200,true,Thread Group 28-1,2513,50,50,90,0
+1762712137720,144,Buscar CEP (via buscar-cep),200,true,Thread Group 28-1,1417,50,50,72,0
+1762712138420,100,Load Home Page,200,true,Thread Group 28-1,4440,50,50,60,0
+1762712138719,537,Buscar CEP (via buscar-cep),200,true,Thread Group 28-1,1565,50,50,268,0
+1762712139486,126,Load Home Page,200,true,Thread Group 29-1,3110,50,50,75,0
+1762712139838,497,Buscar CEP (via buscar-cep),200,true,Thread Group 29-1,1935,50,50,248,0
+1762712140527,308,Load Home Page,200,true,Thread Group 29-1,2494,50,50,184,0
+1762712140946,218,Buscar CEP (via buscar-cep),200,true,Thread Group 29-1,2144,50,50,109,0
+1762712141466,135,Load Home Page,200,true,Thread Group 29-1,3636,50,50,81,0
+1762712141880,372,Buscar CEP (via buscar-cep),200,true,Thread Group 29-1,2183,50,50,186,0
+1762712142423,316,Load Home Page,200,true,Thread Group 29-1,2233,50,50,189,0
+1762712142545,542,Buscar CEP (via buscar-cep),200,true,Thread Group 29-1,2203,50,50,271,0
+1762712143372,105,Load Home Page,200,true,Thread Group 29-1,1717,50,50,63,0
+1762712143785,452,Buscar CEP (via buscar-cep),200,true,Thread Group 29-1,2406,50,50,226,0
+1762712144394,133,Load Home Page,200,true,Thread Group 29-1,1895,50,50,79,0
+1762712144610,464,Buscar CEP (via buscar-cep),200,true,Thread Group 29-1,1079,50,50,232,0
+1762712145430,107,Load Home Page,200,true,Thread Group 29-1,4827,50,50,64,0
+1762712145797,550,Buscar CEP (via buscar-cep),200,true,Thread Group 29-1,527,50,50,275,0
+1762712146525,158,Load Home Page,200,true,Thread Group 29-1,3739,50,50,94,0
+1762712146996,500,Buscar CEP (via buscar-cep),200,true,Thread Group 29-1,1595,50,50,250,0
+1762712147379,117,Load Home Page,200,true,Thread Group 29-1,4406,50,50,70,0
+1762712147523,209,Buscar CEP (via buscar-cep),200,true,Thread Group 29-1,1497,50,50,104,0
+1762712148435,273,Load Home Page,200,true,Thread Group 29-1,4573,50,50,163,0
+1762712148934,340,Buscar CEP (via buscar-cep),200,true,Thread Group 29-1,2121,50,50,170,0
+1762712149412,293,Load Home Page,200,true,Thread Group 30-1,4386,50,50,175,0
+1762712149527,531,Buscar CEP (via buscar-cep),200,true,Thread Group 30-1,859,50,50,265,0
+1762712150472,101,Load Home Page,200,true,Thread Group 30-1,3044,50,50,60,0
+1762712150761,469,Buscar CEP (via buscar-cep),200,true,Thread Group 30-1,1111,50,50,234,0
+1762712151492,96,Load Home Page,200,true,Thread Group 30-1,4164,50,50,57,0
+1762712151938,204,Buscar CEP (via buscar-cep),200,true,Thread Group 30-1,1819,50,50,102,0
+1762712152381,214,Load Home Page,200,true,Thread Group 30-1,2110,50,50,128,0
+1762712152681,325,Buscar CEP (via buscar-cep),200,true,Thread Group 30-1,1858,50,50,162,0
+1762712153517,216,Load Home Page,200,true,Thread Group 30-1,1556,50,50,129,0
+1762712153806,374,Buscar CEP (via buscar-cep),200,true,Thread Group 30-1,1675,50,50,187,0
+1762712154382,237,Load Home Page,200,true,Thread Group 30-1,2153,50,50,142,0
+1762712154700,140,Buscar CEP (via buscar-cep),200,true,Thread Group 30-1,1317,50,50,70,0
+1762712155453,148,Load Home Page,200,true,Thread Group 30-1,4965,50,50,88,0
+1762712155936,492,Buscar CEP (via buscar-cep),200,true,Thread Group 30-1,1878,50,50,246,0
+1762712156518,235,Load Home Page,200,true,Thread Group 30-1,1538,50,50,141,0
+1762712156977,448,Buscar CEP (via buscar-cep),200,true,Thread Group 30-1,2460,50,50,224,0
+1762712157381,251,Load Home Page,200,true,Thread Group 30-1,3466,50,50,150,0
+1762712157871,209,Buscar CEP (via buscar-cep),200,true,Thread Group 30-1,2423,50,50,104,0
+1762712158521,156,Load Home Page,200,true,Thread Group 30-1,4866,50,50,93,0
+1762712158777,279,Buscar CEP (via buscar-cep),200,true,Thread Group 30-1,2258,50,50,139,0
+1762712159544,279,Load Home Page,200,true,Thread Group 31-1,4546,50,50,167,0
+1762712159655,461,Buscar CEP (via buscar-cep),200,true,Thread Group 31-1,2205,50,50,230,0
+1762712160526,256,Load Home Page,200,true,Thread Group 31-1,4743,50,50,153,0
+1762712160911,488,Buscar CEP (via buscar-cep),200,true,Thread Group 31-1,670,50,50,244,0
+1762712161415,291,Load Home Page,200,true,Thread Group 31-1,4026,50,50,174,0
+1762712161695,530,Buscar CEP (via buscar-cep),200,true,Thread Group 31-1,2211,50,50,265,0
+1762712162456,311,Load Home Page,200,true,Thread Group 31-1,2713,50,50,186,0
+1762712162878,411,Buscar CEP (via buscar-cep),200,true,Thread Group 31-1,1227,50,50,205,0
+1762712163413,127,Load Home Page,200,true,Thread Group 31-1,3705,50,50,76,0
+1762712163680,135,Buscar CEP (via buscar-cep),200,true,Thread Group 31-1,2482,50,50,67,0
+1762712164476,210,Load Home Page,200,true,Thread Group 31-1,3349,50,50,126,0
+1762712164854,281,Buscar CEP (via buscar-cep),200,true,Thread Group 31-1,692,50,50,140,0
+1762712165533,220,Load Home Page,200,true,Thread Group 31-1,1907,50,50,132,0
+1762712166024,259,Buscar CEP (via buscar-cep),200,true,Thread Group 31-1,2194,50,50,129,0
+1762712166417,104,Load Home Page,200,true,Thread Group 31-1,1683,50,50,62,0
+1762712166715,589,Buscar CEP (via buscar-cep),200,true,Thread Group 31-1,1624,50,50,294,0
+1762712167409,163,Load Home Page,200,true,Thread Group 31-1,3009,50,50,97,0
+1762712167593,552,Buscar CEP (via buscar-cep),200,true,Thread Group 31-1,2271,50,50,276,0
+1762712168375,295,Load Home Page,200,true,Thread Group 31-1,3283,50,50,177,0
+1762712168798,192,Buscar CEP (via buscar-cep),200,true,Thread Group 31-1,907,50,50,96,0
+1762712169412,186,Load Home Page,200,true,Thread Group 32-1,4125,50,50,111,0
+1762712169825,516,Buscar CEP (via buscar-cep),200,true,Thread Group 32-1,2271,50,50,258,0
+1762712170483,337,Load Home Page,200,true,Thread Group 32-1,2278,50,50,202,0
+1762712170828,127,Buscar CEP (via buscar-cep),200,true,Thread Group 32-1,714,50,50,63,0
+1762712171483,120,Load Home Page,200,true,Thread Group 32-1,3591,50,50,72,0
+1762712171844,135,Buscar CEP (via buscar-cep),200,true,Thread Group 32-1,2328,50,50,67,0
+1762712172489,350,Load Home Page,200,true,Thread Group 32-1,2172,50,50,210,0
+1762712172829,384,Buscar CEP (via buscar-cep),200,true,Thread Group 32-1,1141,50,50,192,0
+1762712173371,206,Load Home Page,200,true,Thread Group 32-1,4341,50,50,123,0
+1762712173483,562,Buscar CEP (via buscar-cep),200,true,Thread Group 32-1,2104,50,50,281,0
+1762712174407,276,Load Home Page,200,true,Thread Group 32-1,3787,50,50,165,0
+1762712174791,538,Buscar CEP (via buscar-cep),200,true,Thread Group 32-1,1634,50,50,269,0
+1762712175417,203,Load Home Page,200,true,Thread Group 32-1,3579,50,50,121,0
+1762712175902,273,Buscar CEP (via buscar-cep),200,true,Thread Group 32-1,551,50,50,136,0
+1762712176506,316,Load Home Page,200,true,Thread Group 32-1,4747,50,50,189,0
+1762712176969,249,Buscar CEP (via buscar-cep),200,true,Thread Group 32-1,1893,50,50,124,0
+1762712177432,181,Load Home Page,200,true,Thread Group 32-1,3811,50,50,108,0
+1762712177665,155,Buscar CEP (via buscar-cep),200,true,Thread Group 32-1,2438,50,50,77,0
+1762712178449,284,Load Home Page,200,true,Thread Group 32-1,4911,50,50,170,0
+1762712178843,424,Buscar CEP (via buscar-cep),200,true,Thread Group 32-1,1329,50,50,212,0
+1762712179553,96,Load Home Page,200,true,Thread Group 33-1,3162,50,50,57,0
+1762712179741,593,Buscar CEP (via buscar-cep),200,true,Thread Group 33-1,2477,50,50,296,0
+1762712180372,270,Load Home Page,200,true,Thread Group 33-1,4125,50,50,162,0
+1762712180818,239,Buscar CEP (via buscar-cep),200,true,Thread Group 33-1,599,50,50,119,0
+1762712181557,131,Load Home Page,200,true,Thread Group 33-1,2370,50,50,78,0
+1762712181711,149,Buscar CEP (via buscar-cep),200,true,Thread Group 33-1,1833,50,50,74,0
+1762712182417,162,Load Home Page,200,true,Thread Group 33-1,2861,50,50,97,0
+1762712182826,311,Buscar CEP (via buscar-cep),200,true,Thread Group 33-1,1824,50,50,155,0
+1762712183472,266,Load Home Page,200,true,Thread Group 33-1,4266,50,50,159,0
+1762712183724,159,Buscar CEP (via buscar-cep),200,true,Thread Group 33-1,892,50,50,79,0
+1762712184415,335,Load Home Page,200,true,Thread Group 33-1,4377,50,50,201,0
+1762712184650,572,Buscar CEP (via buscar-cep),200,true,Thread Group 33-1,919,50,50,286,0
+1762712185365,117,Load Home Page,200,true,Thread Group 33-1,1743,50,50,70,0
+1762712185498,475,Buscar CEP (via buscar-cep),200,true,Thread Group 33-1,1118,50,50,237,0
+1762712186437,95,Load Home Page,200,true,Thread Group 33-1,3522,50,50,57,0
+1762712186746,594,Buscar CEP (via buscar-cep),200,true,Thread Group 33-1,844,50,50,297,0
+1762712187556,235,Load Home Page,200,true,Thread Group 33-1,1951,50,50,141,0
+1762712188049,111,Buscar CEP (via buscar-cep),200,true,Thread Group 33-1,2182,50,50,55,0
+1762712188396,329,Load Home Page,200,true,Thread Group 33-1,3474,50,50,197,0
+1762712188607,576,Buscar CEP (via buscar-cep),200,true,Thread Group 33-1,510,50,50,288,0
+1762712189496,318,Load Home Page,200,true,Thread Group 34-1,2781,50,50,190,0
+1762712189660,503,Buscar CEP (via buscar-cep),200,true,Thread Group 34-1,2393,50,50,251,0
+1762712190404,175,Load Home Page,200,true,Thread Group 34-1,1998,50,50,105,0
+1762712190777,430,Buscar CEP (via buscar-cep),200,true,Thread Group 34-1,1894,50,50,215,0
+1762712191465,172,Load Home Page,200,true,Thread Group 34-1,3505,50,50,103,0
+1762712191685,575,Buscar CEP (via buscar-cep),200,true,Thread Group 34-1,1739,50,50,287,0
+1762712192478,334,Load Home Page,200,true,Thread Group 34-1,4014,50,50,200,0
+1762712192822,480,Buscar CEP (via buscar-cep),200,true,Thread Group 34-1,666,50,50,240,0
+1762712193466,171,Load Home Page,200,true,Thread Group 34-1,4952,50,50,102,0
+1762712193661,543,Buscar CEP (via buscar-cep),200,true,Thread Group 34-1,980,50,50,271,0
+1762712194550,99,Load Home Page,200,true,Thread Group 34-1,3938,50,50,59,0
+1762712195027,524,Buscar CEP (via buscar-cep),200,true,Thread Group 34-1,2290,50,50,262,0
+1762712195437,173,Load Home Page,200,true,Thread Group 34-1,1576,50,50,103,0
+1762712195837,503,Buscar CEP (via buscar-cep),200,true,Thread Group 34-1,778,50,50,251,0
+1762712196486,184,Load Home Page,200,true,Thread Group 34-1,4721,50,50,110,0
+1762712196605,375,Buscar CEP (via buscar-cep),200,true,Thread Group 34-1,1601,50,50,187,0
+1762712197541,310,Load Home Page,200,true,Thread Group 34-1,4008,50,50,186,0
+1762712197705,586,Buscar CEP (via buscar-cep),200,true,Thread Group 34-1,1095,50,50,293,0
+1762712198498,233,Load Home Page,200,true,Thread Group 34-1,1931,50,50,139,0
+1762712198823,202,Buscar CEP (via buscar-cep),200,true,Thread Group 34-1,1495,50,50,101,0
+1762712199368,235,Load Home Page,200,true,Thread Group 35-1,3759,50,50,141,0
+1762712199502,328,Buscar CEP (via buscar-cep),200,true,Thread Group 35-1,1244,50,50,164,0
+1762712200418,173,Load Home Page,200,true,Thread Group 35-1,4366,50,50,103,0
+1762712200730,363,Buscar CEP (via buscar-cep),200,true,Thread Group 35-1,2227,50,50,181,0
+1762712201542,139,Load Home Page,200,true,Thread Group 35-1,2031,50,50,83,0
+1762712201672,253,Buscar CEP (via buscar-cep),200,true,Thread Group 35-1,920,50,50,126,0
+1762712202529,87,Load Home Page,200,true,Thread Group 35-1,2980,50,50,52,0
+1762712202654,431,Buscar CEP (via buscar-cep),200,true,Thread Group 35-1,1614,50,50,215,0
+1762712203377,302,Load Home Page,200,true,Thread Group 35-1,3716,50,50,181,0
+1762712203650,537,Buscar CEP (via buscar-cep),200,true,Thread Group 35-1,1662,50,50,268,0
+1762712204494,346,Load Home Page,200,true,Thread Group 35-1,3923,50,50,207,0
+1762712204850,124,Buscar CEP (via buscar-cep),200,true,Thread Group 35-1,561,50,50,62,0
+1762712205402,279,Load Home Page,200,true,Thread Group 35-1,3002,50,50,167,0
+1762712205683,486,Buscar CEP (via buscar-cep),200,true,Thread Group 35-1,1773,50,50,243,0
+1762712206405,180,Load Home Page,200,true,Thread Group 35-1,4529,50,50,108,0
+1762712206864,572,Buscar CEP (via buscar-cep),200,true,Thread Group 35-1,1006,50,50,286,0
+1762712207400,258,Load Home Page,200,true,Thread Group 35-1,1792,50,50,154,0
+1762712207700,499,Buscar CEP (via buscar-cep),200,true,Thread Group 35-1,1872,50,50,249,0
+1762712208470,122,Load Home Page,200,true,Thread Group 35-1,4887,50,50,73,0
+1762712208632,407,Buscar CEP (via buscar-cep),200,true,Thread Group 35-1,1756,50,50,203,0
+1762712209374,117,Load Home Page,200,true,Thread Group 36-1,4686,50,50,70,0
+1762712209753,439,Buscar CEP (via buscar-cep),200,true,Thread Group 36-1,1127,50,50,219,0
+1762712210504,115,Load Home Page,200,true,Thread Group 36-1,3472,50,50,69,0
+1762712210695,197,Buscar CEP (via buscar-cep),200,true,Thread Group 36-1,1955,50,50,98,0
+1762712211417,189,Load Home Page,200,true,Thread Group 36-1,2291,50,50,113,0
+1762712211700,118,Buscar CEP (via buscar-cep),200,true,Thread Group 36-1,1791,50,50,59,0
+1762712212516,332,Load Home Page,200,true,Thread Group 36-1,4228,50,50,199,0
+1762712212946,103,Buscar CEP (via buscar-cep),200,true,Thread Group 36-1,1268,50,50,51,0
+1762712213433,227,Load Home Page,200,true,Thread Group 36-1,4506,50,50,136,0
+1762712213890,458,Buscar CEP (via buscar-cep),200,true,Thread Group 36-1,751,50,50,229,0
+1762712214509,263,Load Home Page,200,true,Thread Group 36-1,2915,50,50,157,0
+1762712214909,443,Buscar CEP (via buscar-cep),200,true,Thread Group 36-1,502,50,50,221,0
+1762712215446,279,Load Home Page,200,true,Thread Group 36-1,3144,50,50,167,0
+1762712215559,589,Buscar CEP (via buscar-cep),200,true,Thread Group 36-1,1261,50,50,294,0
+1762712216510,313,Load Home Page,200,true,Thread Group 36-1,4723,50,50,187,0
+1762712216899,208,Buscar CEP (via buscar-cep),200,true,Thread Group 36-1,568,50,50,104,0
+1762712217519,198,Load Home Page,200,true,Thread Group 36-1,3755,50,50,118,0
+1762712217657,264,Buscar CEP (via buscar-cep),200,true,Thread Group 36-1,1081,50,50,132,0
+1762712218554,146,Load Home Page,200,true,Thread Group 36-1,3841,50,50,87,0
+1762712218713,395,Buscar CEP (via buscar-cep),200,true,Thread Group 36-1,659,50,50,197,0
+1762712219462,165,Load Home Page,200,true,Thread Group 37-1,2866,50,50,99,0
+1762712219912,266,Buscar CEP (via buscar-cep),200,true,Thread Group 37-1,1373,50,50,133,0
+1762712220495,260,Load Home Page,200,true,Thread Group 37-1,4664,50,50,156,0
+1762712220913,431,Buscar CEP (via buscar-cep),200,true,Thread Group 37-1,2073,50,50,215,0
+1762712221438,137,Load Home Page,200,true,Thread Group 37-1,3269,50,50,82,0
+1762712221819,341,Buscar CEP (via buscar-cep),200,true,Thread Group 37-1,2096,50,50,170,0
+1762712222431,139,Load Home Page,200,true,Thread Group 37-1,2574,50,50,83,0
+1762712222531,560,Buscar CEP (via buscar-cep),200,true,Thread Group 37-1,2486,50,50,280,0
+1762712223415,249,Load Home Page,200,true,Thread Group 37-1,4838,50,50,149,0
+1762712223740,177,Buscar CEP (via buscar-cep),200,true,Thread Group 37-1,1813,50,50,88,0
+1762712224518,130,Load Home Page,200,true,Thread Group 37-1,1650,50,50,78,0
+1762712224719,345,Buscar CEP (via buscar-cep),200,true,Thread Group 37-1,1974,50,50,172,0
+1762712225472,286,Load Home Page,200,true,Thread Group 37-1,1717,50,50,171,0
+1762712225969,283,Buscar CEP (via buscar-cep),200,true,Thread Group 37-1,1266,50,50,141,0
+1762712226472,211,Load Home Page,200,true,Thread Group 37-1,2218,50,50,126,0
+1762712226703,568,Buscar CEP (via buscar-cep),200,true,Thread Group 37-1,826,50,50,284,0
+1762712227455,155,Load Home Page,200,true,Thread Group 37-1,4163,50,50,93,0
+1762712227842,167,Buscar CEP (via buscar-cep),200,true,Thread Group 37-1,1715,50,50,83,0
+1762712228402,226,Load Home Page,200,true,Thread Group 37-1,1675,50,50,135,0
+1762712228536,529,Buscar CEP (via buscar-cep),200,true,Thread Group 37-1,1477,50,50,264,0
+1762712229443,175,Load Home Page,200,true,Thread Group 38-1,1922,50,50,105,0
+1762712229663,588,Buscar CEP (via buscar-cep),200,true,Thread Group 38-1,1309,50,50,294,0
+1762712230414,281,Load Home Page,200,true,Thread Group 38-1,3360,50,50,168,0
+1762712230533,501,Buscar CEP (via buscar-cep),200,true,Thread Group 38-1,567,50,50,250,0
+1762712231458,87,Load Home Page,200,true,Thread Group 38-1,3336,50,50,52,0
+1762712231821,346,Buscar CEP (via buscar-cep),200,true,Thread Group 38-1,660,50,50,173,0
+1762712232533,181,Load Home Page,200,true,Thread Group 38-1,4610,50,50,108,0
+1762712232824,336,Buscar CEP (via buscar-cep),200,true,Thread Group 38-1,590,50,50,168,0
+1762712233504,209,Load Home Page,200,true,Thread Group 38-1,4000,50,50,125,0
+1762712233677,313,Buscar CEP (via buscar-cep),200,true,Thread Group 38-1,675,50,50,156,0
+1762712234470,141,Load Home Page,200,true,Thread Group 38-1,4152,50,50,84,0
+1762712234890,129,Buscar CEP (via buscar-cep),200,true,Thread Group 38-1,1139,50,50,64,0
+1762712235403,218,Load Home Page,200,true,Thread Group 38-1,2899,50,50,130,0
+1762712235789,545,Buscar CEP (via buscar-cep),200,true,Thread Group 38-1,1361,50,50,272,0
+1762712236366,178,Load Home Page,200,true,Thread Group 38-1,3001,50,50,106,0
+1762712236644,569,Buscar CEP (via buscar-cep),200,true,Thread Group 38-1,1009,50,50,284,0
+1762712237529,323,Load Home Page,200,true,Thread Group 38-1,2027,50,50,193,0
+1762712237788,427,Buscar CEP (via buscar-cep),200,true,Thread Group 38-1,1274,50,50,213,0
+1762712238519,200,Load Home Page,200,true,Thread Group 38-1,1663,50,50,120,0
+1762712238965,157,Buscar CEP (via buscar-cep),200,true,Thread Group 38-1,1726,50,50,78,0
+1762712239530,106,Load Home Page,200,true,Thread Group 39-1,4165,50,50,63,0
+1762712239929,153,Buscar CEP (via buscar-cep),200,true,Thread Group 39-1,833,50,50,76,0
+1762712240494,269,Load Home Page,200,true,Thread Group 39-1,2256,50,50,161,0
+1762712240706,439,Buscar CEP (via buscar-cep),200,true,Thread Group 39-1,1786,50,50,219,0
+1762712241495,177,Load Home Page,200,true,Thread Group 39-1,4862,50,50,106,0
+1762712241819,542,Buscar CEP (via buscar-cep),200,true,Thread Group 39-1,1546,50,50,271,0
+1762712242480,308,Load Home Page,200,true,Thread Group 39-1,4937,50,50,184,0
+1762712242901,556,Buscar CEP (via buscar-cep),200,true,Thread Group 39-1,1419,50,50,278,0
+1762712243441,174,Load Home Page,200,true,Thread Group 39-1,2635,50,50,104,0
+1762712243822,417,Buscar CEP (via buscar-cep),200,true,Thread Group 39-1,1238,50,50,208,0
+1762712244531,138,Load Home Page,200,true,Thread Group 39-1,4020,50,50,82,0
+1762712244669,137,Buscar CEP (via buscar-cep),200,true,Thread Group 39-1,2146,50,50,68,0
+1762712245458,192,Load Home Page,200,true,Thread Group 39-1,2471,50,50,115,0
+1762712245842,97,Buscar CEP (via buscar-cep),200,true,Thread Group 39-1,2200,50,50,48,0
+1762712246482,191,Load Home Page,200,true,Thread Group 39-1,4702,50,50,114,0
+1762712246602,238,Buscar CEP (via buscar-cep),200,true,Thread Group 39-1,1443,50,50,119,0
+1762712247481,207,Load Home Page,200,true,Thread Group 39-1,2508,50,50,124,0
+1762712247714,261,Buscar CEP (via buscar-cep),200,true,Thread Group 39-1,1101,50,50,130,0
+1762712248491,283,Load Home Page,200,true,Thread Group 39-1,3433,50,50,169,0
+1762712248984,319,Buscar CEP (via buscar-cep),200,true,Thread Group 39-1,1078,50,50,159,0
+1762712249412,160,Load Home Page,200,true,Thread Group 40-1,3574,50,50,96,0
+1762712249590,422,Buscar CEP (via buscar-cep),200,true,Thread Group 40-1,1123,50,50,211,0
+1762712250392,125,Load Home Page,200,true,Thread Group 40-1,4520,50,50,75,0
+1762712250708,402,Buscar CEP (via buscar-cep),200,true,Thread Group 40-1,1261,50,50,201,0
+1762712251462,83,Load Home Page,200,true,Thread Group 40-1,1780,50,50,49,0
+1762712251904,395,Buscar CEP (via buscar-cep),200,true,Thread Group 40-1,712,50,50,197,0
+1762712252509,242,Load Home Page,200,true,Thread Group 40-1,4419,50,50,145,0
+1762712252884,538,Buscar CEP (via buscar-cep),200,true,Thread Group 40-1,1053,50,50,269,0
+1762712253392,260,Load Home Page,200,true,Thread Group 40-1,2999,50,50,156,0
+1762712253494,431,Buscar CEP (via buscar-cep),200,true,Thread Group 40-1,901,50,50,215,0
+1762712254461,197,Load Home Page,200,true,Thread Group 40-1,3618,50,50,118,0
+1762712254767,218,Buscar CEP (via buscar-cep),200,true,Thread Group 40-1,1239,50,50,109,0
+1762712255448,117,Load Home Page,200,true,Thread Group 40-1,2666,50,50,70,0
+1762712255719,496,Buscar CEP (via buscar-cep),200,true,Thread Group 40-1,1050,50,50,248,0
+1762712256489,280,Load Home Page,200,true,Thread Group 40-1,3094,50,50,168,0
+1762712256760,95,Buscar CEP (via buscar-cep),200,true,Thread Group 40-1,1284,50,50,47,0
+1762712257503,205,Load Home Page,200,true,Thread Group 40-1,1655,50,50,123,0
+1762712257846,115,Buscar CEP (via buscar-cep),200,true,Thread Group 40-1,2158,50,50,57,0
+1762712258459,118,Load Home Page,200,true,Thread Group 40-1,2832,50,50,70,0
+1762712258852,446,Buscar CEP (via buscar-cep),200,true,Thread Group 40-1,1860,50,50,223,0
+1762712259470,241,Load Home Page,200,true,Thread Group 41-1,2650,50,50,144,0
+1762712259952,288,Buscar CEP (via buscar-cep),200,true,Thread Group 41-1,1599,50,50,144,0
+1762712260547,268,Load Home Page,200,true,Thread Group 41-1,4694,50,50,160,0
+1762712260669,205,Buscar CEP (via buscar-cep),200,true,Thread Group 41-1,1674,50,50,102,0
+1762712261428,239,Load Home Page,200,true,Thread Group 41-1,4453,50,50,143,0
+1762712261735,541,Buscar CEP (via buscar-cep),200,true,Thread Group 41-1,749,50,50,270,0
+1762712262439,235,Load Home Page,200,true,Thread Group 41-1,4855,50,50,141,0
+1762712262634,570,Buscar CEP (via buscar-cep),200,true,Thread Group 41-1,2339,50,50,285,0
+1762712263388,348,Load Home Page,200,true,Thread Group 41-1,3703,50,50,208,0
+1762712263702,373,Buscar CEP (via buscar-cep),200,true,Thread Group 41-1,906,50,50,186,0
+1762712264412,181,Load Home Page,200,true,Thread Group 41-1,4168,50,50,108,0
+1762712264680,296,Buscar CEP (via buscar-cep),200,true,Thread Group 41-1,727,50,50,148,0
+1762712265529,285,Load Home Page,200,true,Thread Group 41-1,2615,50,50,171,0
+1762712265872,171,Buscar CEP (via buscar-cep),200,true,Thread Group 41-1,2466,50,50,85,0
+1762712266519,301,Load Home Page,200,true,Thread Group 41-1,2437,50,50,180,0
+1762712266737,139,Buscar CEP (via buscar-cep),200,true,Thread Group 41-1,549,50,50,69,0
+1762712267477,348,Load Home Page,200,true,Thread Group 41-1,3364,50,50,208,0
+1762712267596,586,Buscar CEP (via buscar-cep),200,true,Thread Group 41-1,914,50,50,293,0
+1762712268554,111,Load Home Page,200,true,Thread Group 41-1,4110,50,50,66,0
+1762712268879,128,Buscar CEP (via buscar-cep),200,true,Thread Group 41-1,2249,50,50,64,0
+1762712269399,285,Load Home Page,200,true,Thread Group 42-1,3120,50,50,171,0
+1762712269870,195,Buscar CEP (via buscar-cep),200,true,Thread Group 42-1,2050,50,50,97,0
+1762712270443,324,Load Home Page,200,true,Thread Group 42-1,4750,50,50,194,0
+1762712270579,590,Buscar CEP (via buscar-cep),200,true,Thread Group 42-1,885,50,50,295,0
+1762712271467,165,Load Home Page,200,true,Thread Group 42-1,2587,50,50,99,0
+1762712271806,550,Buscar CEP (via buscar-cep),200,true,Thread Group 42-1,1801,50,50,275,0
+1762712272364,175,Load Home Page,200,true,Thread Group 42-1,1723,50,50,105,0
+1762712272743,234,Buscar CEP (via buscar-cep),200,true,Thread Group 42-1,1617,50,50,117,0
+1762712273530,89,Load Home Page,200,true,Thread Group 42-1,2191,50,50,53,0
+1762712273998,522,Buscar CEP (via buscar-cep),200,true,Thread Group 42-1,900,50,50,261,0
+1762712274437,337,Load Home Page,200,true,Thread Group 42-1,3162,50,50,202,0
+1762712274754,133,Buscar CEP (via buscar-cep),200,true,Thread Group 42-1,1271,50,50,66,0
+1762712275449,276,Load Home Page,200,true,Thread Group 42-1,2306,50,50,165,0
+1762712275689,335,Buscar CEP (via buscar-cep),200,true,Thread Group 42-1,1288,50,50,167,0
+1762712276492,225,Load Home Page,200,true,Thread Group 42-1,1923,50,50,135,0
+1762712276635,237,Buscar CEP (via buscar-cep),200,true,Thread Group 42-1,812,50,50,118,0
+1762712277444,255,Load Home Page,200,true,Thread Group 42-1,2953,50,50,153,0
+1762712277614,381,Buscar CEP (via buscar-cep),200,true,Thread Group 42-1,2075,50,50,190,0
+1762712278364,268,Load Home Page,200,true,Thread Group 42-1,3091,50,50,160,0
+1762712278474,513,Buscar CEP (via buscar-cep),200,true,Thread Group 42-1,1354,50,50,256,0
+1762712279366,199,Load Home Page,200,true,Thread Group 43-1,3257,50,50,119,0
+1762712279796,208,Buscar CEP (via buscar-cep),200,true,Thread Group 43-1,1828,50,50,104,0
+1762712280400,263,Load Home Page,200,true,Thread Group 43-1,1635,50,50,157,0
+1762712280526,424,Buscar CEP (via buscar-cep),200,true,Thread Group 43-1,700,50,50,212,0
+1762712281396,194,Load Home Page,200,true,Thread Group 43-1,4365,50,50,116,0
+1762712281698,308,Buscar CEP (via buscar-cep),200,true,Thread Group 43-1,589,50,50,154,0
+1762712282462,101,Load Home Page,200,true,Thread Group 43-1,4721,50,50,60,0
+1762712282683,99,Buscar CEP (via buscar-cep),200,true,Thread Group 43-1,2478,50,50,49,0
+1762712283450,250,Load Home Page,200,true,Thread Group 43-1,1850,50,50,150,0
+1762712283880,229,Buscar CEP (via buscar-cep),200,true,Thread Group 43-1,1393,50,50,114,0
+1762712284379,162,Load Home Page,200,true,Thread Group 43-1,3506,50,50,97,0
+1762712284637,584,Buscar CEP (via buscar-cep),200,true,Thread Group 43-1,2009,50,50,292,0
+1762712285400,194,Load Home Page,200,true,Thread Group 43-1,1899,50,50,116,0
+1762712285755,344,Buscar CEP (via buscar-cep),200,true,Thread Group 43-1,561,50,50,172,0
+1762712286494,203,Load Home Page,200,true,Thread Group 43-1,4340,50,50,121,0
+1762712286722,201,Buscar CEP (via buscar-cep),200,true,Thread Group 43-1,1164,50,50,100,0
+1762712287551,160,Load Home Page,200,true,Thread Group 43-1,3801,50,50,96,0
+1762712287782,483,Buscar CEP (via buscar-cep),200,true,Thread Group 43-1,1841,50,50,241,0
+1762712288498,138,Load Home Page,200,true,Thread Group 43-1,3939,50,50,82,0
+1762712288796,525,Buscar CEP (via buscar-cep),200,true,Thread Group 43-1,1726,50,50,262,0
+1762712289546,318,Load Home Page,200,true,Thread Group 44-1,2779,50,50,190,0
+1762712289958,259,Buscar CEP (via buscar-cep),200,true,Thread Group 44-1,2132,50,50,129,0
+1762712290372,232,Load Home Page,200,true,Thread Group 44-1,2924,50,50,139,0
+1762712290569,598,Buscar CEP (via buscar-cep),200,true,Thread Group 44-1,545,50,50,299,0
+1762712291382,216,Load Home Page,200,true,Thread Group 44-1,1787,50,50,129,0
+1762712291772,464,Buscar CEP (via buscar-cep),200,true,Thread Group 44-1,1389,50,50,232,0
+1762712292526,313,Load Home Page,200,true,Thread Group 44-1,4823,50,50,187,0
+1762712292899,180,Buscar CEP (via buscar-cep),200,true,Thread Group 44-1,1360,50,50,90,0
+1762712293388,136,Load Home Page,200,true,Thread Group 44-1,1968,50,50,81,0
+1762712293550,346,Buscar CEP (via buscar-cep),200,true,Thread Group 44-1,1567,50,50,173,0
+1762712294431,89,Load Home Page,200,true,Thread Group 44-1,2109,50,50,53,0
+1762712294691,118,Buscar CEP (via buscar-cep),200,true,Thread Group 44-1,1112,50,50,59,0
+1762712295512,349,Load Home Page,200,true,Thread Group 44-1,2624,50,50,209,0
+1762712295932,306,Buscar CEP (via buscar-cep),200,true,Thread Group 44-1,739,50,50,153,0
+1762712296486,86,Load Home Page,200,true,Thread Group 44-1,2640,50,50,51,0
+1762712296775,256,Buscar CEP (via buscar-cep),200,true,Thread Group 44-1,692,50,50,128,0
+1762712297547,104,Load Home Page,200,true,Thread Group 44-1,2229,50,50,62,0
+1762712297889,393,Buscar CEP (via buscar-cep),200,true,Thread Group 44-1,2485,50,50,196,0
+1762712298366,307,Load Home Page,200,true,Thread Group 44-1,2071,50,50,184,0
+1762712298751,317,Buscar CEP (via buscar-cep),200,true,Thread Group 44-1,1023,50,50,158,0
+1762712299492,241,Load Home Page,200,true,Thread Group 45-1,2515,50,50,144,0
+1762712299728,115,Buscar CEP (via buscar-cep),200,true,Thread Group 45-1,546,50,50,57,0
+1762712300516,227,Load Home Page,200,true,Thread Group 45-1,4120,50,50,136,0
+1762712300775,282,Buscar CEP (via buscar-cep),200,true,Thread Group 45-1,2312,50,50,141,0
+1762712301411,220,Load Home Page,200,true,Thread Group 45-1,3533,50,50,132,0
+1762712301780,401,Buscar CEP (via buscar-cep),200,true,Thread Group 45-1,1434,50,50,200,0
+1762712302540,98,Load Home Page,200,true,Thread Group 45-1,4332,50,50,58,0
+1762712302754,464,Buscar CEP (via buscar-cep),200,true,Thread Group 45-1,524,50,50,232,0
+1762712303543,213,Load Home Page,200,true,Thread Group 45-1,4647,50,50,127,0
+1762712303660,408,Buscar CEP (via buscar-cep),200,true,Thread Group 45-1,1032,50,50,204,0
+1762712304444,229,Load Home Page,200,true,Thread Group 45-1,2836,50,50,137,0
+1762712304745,266,Buscar CEP (via buscar-cep),200,true,Thread Group 45-1,1888,50,50,133,0
+1762712305415,89,Load Home Page,200,true,Thread Group 45-1,2512,50,50,53,0
+1762712305860,544,Buscar CEP (via buscar-cep),200,true,Thread Group 45-1,1485,50,50,272,0
+1762712306520,276,Load Home Page,200,true,Thread Group 45-1,3857,50,50,165,0
+1762712306852,173,Buscar CEP (via buscar-cep),200,true,Thread Group 45-1,665,50,50,86,0
+1762712307483,197,Load Home Page,200,true,Thread Group 45-1,3676,50,50,118,0
+1762712307599,474,Buscar CEP (via buscar-cep),200,true,Thread Group 45-1,816,50,50,237,0
+1762712308472,209,Load Home Page,200,true,Thread Group 45-1,4761,50,50,125,0
+1762712308796,204,Buscar CEP (via buscar-cep),200,true,Thread Group 45-1,2399,50,50,102,0
+1762712309558,147,Load Home Page,200,true,Thread Group 46-1,3012,50,50,88,0
+1762712309958,465,Buscar CEP (via buscar-cep),200,true,Thread Group 46-1,771,50,50,232,0
+1762712310545,268,Load Home Page,200,true,Thread Group 46-1,3665,50,50,160,0
+1762712310866,523,Buscar CEP (via buscar-cep),200,true,Thread Group 46-1,820,50,50,261,0
+1762712311430,193,Load Home Page,200,true,Thread Group 46-1,4370,50,50,115,0
+1762712311815,298,Buscar CEP (via buscar-cep),200,true,Thread Group 46-1,1980,50,50,149,0
+1762712312442,228,Load Home Page,200,true,Thread Group 46-1,1860,50,50,136,0
+1762712312606,482,Buscar CEP (via buscar-cep),200,true,Thread Group 46-1,640,50,50,241,0
+1762712313562,324,Load Home Page,200,true,Thread Group 46-1,3766,50,50,194,0
+1762712313801,203,Buscar CEP (via buscar-cep),200,true,Thread Group 46-1,2330,50,50,101,0
+1762712314416,232,Load Home Page,200,true,Thread Group 46-1,1811,50,50,139,0
+1762712314590,456,Buscar CEP (via buscar-cep),200,true,Thread Group 46-1,1106,50,50,228,0
+1762712315422,335,Load Home Page,200,true,Thread Group 46-1,2347,50,50,201,0
+1762712315748,111,Buscar CEP (via buscar-cep),200,true,Thread Group 46-1,1334,50,50,55,0
+1762712316362,141,Load Home Page,200,true,Thread Group 46-1,3210,50,50,84,0
+1762712316706,284,Buscar CEP (via buscar-cep),200,true,Thread Group 46-1,1818,50,50,142,0
+1762712317452,136,Load Home Page,200,true,Thread Group 46-1,4632,50,50,81,0
+1762712317756,486,Buscar CEP (via buscar-cep),200,true,Thread Group 46-1,955,50,50,243,0
+1762712318422,122,Load Home Page,200,true,Thread Group 46-1,4968,50,50,73,0
+1762712318607,510,Buscar CEP (via buscar-cep),200,true,Thread Group 46-1,2089,50,50,255,0
+1762712319520,182,Load Home Page,200,true,Thread Group 47-1,1635,50,50,109,0
+1762712319677,315,Buscar CEP (via buscar-cep),200,true,Thread Group 47-1,1915,50,50,157,0
+1762712320487,218,Load Home Page,200,true,Thread Group 47-1,1793,50,50,130,0
+1762712320741,363,Buscar CEP (via buscar-cep),200,true,Thread Group 47-1,1978,50,50,181,0
+1762712321518,145,Load Home Page,200,true,Thread Group 47-1,2273,50,50,87,0
+1762712321910,494,Buscar CEP (via buscar-cep),200,true,Thread Group 47-1,1977,50,50,247,0
+1762712322447,235,Load Home Page,200,true,Thread Group 47-1,3978,50,50,141,0
+1762712322706,267,Buscar CEP (via buscar-cep),200,true,Thread Group 47-1,1777,50,50,133,0
+1762712323547,297,Load Home Page,200,true,Thread Group 47-1,3204,50,50,178,0
+1762712323850,304,Buscar CEP (via buscar-cep),200,true,Thread Group 47-1,1871,50,50,152,0
+1762712324449,289,Load Home Page,200,true,Thread Group 47-1,3120,50,50,173,0
+1762712324744,469,Buscar CEP (via buscar-cep),200,true,Thread Group 47-1,2418,50,50,234,0
+1762712325458,188,Load Home Page,200,true,Thread Group 47-1,4991,50,50,112,0
+1762712325930,163,Buscar CEP (via buscar-cep),200,true,Thread Group 47-1,990,50,50,81,0
+1762712326469,94,Load Home Page,200,true,Thread Group 47-1,3579,50,50,56,0
+1762712326727,458,Buscar CEP (via buscar-cep),200,true,Thread Group 47-1,823,50,50,229,0
+1762712327416,305,Load Home Page,200,true,Thread Group 47-1,2691,50,50,183,0
+1762712327860,147,Buscar CEP (via buscar-cep),200,true,Thread Group 47-1,1674,50,50,73,0
+1762712328420,184,Load Home Page,200,true,Thread Group 47-1,2100,50,50,110,0
+1762712328816,96,Buscar CEP (via buscar-cep),200,true,Thread Group 47-1,1611,50,50,48,0
+1762712329515,188,Load Home Page,200,true,Thread Group 48-1,3862,50,50,112,0
+1762712329935,356,Buscar CEP (via buscar-cep),200,true,Thread Group 48-1,916,50,50,178,0
+1762712330470,155,Load Home Page,200,true,Thread Group 48-1,4585,50,50,93,0
+1762712330965,214,Buscar CEP (via buscar-cep),200,true,Thread Group 48-1,2336,50,50,107,0
+1762712331536,120,Load Home Page,200,true,Thread Group 48-1,2491,50,50,72,0
+1762712331910,240,Buscar CEP (via buscar-cep),200,true,Thread Group 48-1,1076,50,50,120,0
+1762712332413,330,Load Home Page,200,true,Thread Group 48-1,3794,50,50,198,0
+1762712332843,113,Buscar CEP (via buscar-cep),200,true,Thread Group 48-1,1004,50,50,56,0
+1762712333517,276,Load Home Page,200,true,Thread Group 48-1,2926,50,50,165,0
+1762712333839,537,Buscar CEP (via buscar-cep),200,true,Thread Group 48-1,790,50,50,268,0
+1762712334452,305,Load Home Page,200,true,Thread Group 48-1,2895,50,50,183,0
+1762712334857,224,Buscar CEP (via buscar-cep),200,true,Thread Group 48-1,1913,50,50,112,0
+1762712335406,193,Load Home Page,200,true,Thread Group 48-1,3587,50,50,115,0
+1762712335514,278,Buscar CEP (via buscar-cep),200,true,Thread Group 48-1,2469,50,50,139,0
+1762712336398,259,Load Home Page,200,true,Thread Group 48-1,4717,50,50,155,0
+1762712336566,338,Buscar CEP (via buscar-cep),200,true,Thread Group 48-1,820,50,50,169,0
+1762712337543,185,Load Home Page,200,true,Thread Group 48-1,3449,50,50,111,0
+1762712337998,465,Buscar CEP (via buscar-cep),200,true,Thread Group 48-1,1394,50,50,232,0
+1762712338398,298,Load Home Page,200,true,Thread Group 48-1,2148,50,50,178,0
+1762712338828,460,Buscar CEP (via buscar-cep),200,true,Thread Group 48-1,1462,50,50,230,0
+1762712339503,88,Load Home Page,200,true,Thread Group 49-1,4153,50,50,52,0
+1762712339880,119,Buscar CEP (via buscar-cep),200,true,Thread Group 49-1,2406,50,50,59,0
+1762712340482,200,Load Home Page,200,true,Thread Group 49-1,3454,50,50,120,0
+1762712340703,197,Buscar CEP (via buscar-cep),200,true,Thread Group 49-1,1010,50,50,98,0
+1762712341431,296,Load Home Page,200,true,Thread Group 49-1,4959,50,50,177,0
+1762712341745,275,Buscar CEP (via buscar-cep),200,true,Thread Group 49-1,922,50,50,137,0
+1762712342505,288,Load Home Page,200,true,Thread Group 49-1,2367,50,50,172,0
+1762712342647,299,Buscar CEP (via buscar-cep),200,true,Thread Group 49-1,2425,50,50,149,0
+1762712343517,329,Load Home Page,200,true,Thread Group 49-1,3943,50,50,197,0
+1762712343942,218,Buscar CEP (via buscar-cep),200,true,Thread Group 49-1,900,50,50,109,0
+1762712344466,196,Load Home Page,200,true,Thread Group 49-1,2701,50,50,117,0
+1762712344918,264,Buscar CEP (via buscar-cep),200,true,Thread Group 49-1,1316,50,50,132,0
+1762712345444,311,Load Home Page,200,true,Thread Group 49-1,2675,50,50,186,0
+1762712345943,142,Buscar CEP (via buscar-cep),200,true,Thread Group 49-1,1446,50,50,71,0
+1762712346545,180,Load Home Page,200,true,Thread Group 49-1,1934,50,50,108,0
+1762712346845,121,Buscar CEP (via buscar-cep),200,true,Thread Group 49-1,910,50,50,60,0
+1762712347392,251,Load Home Page,200,true,Thread Group 49-1,1978,50,50,150,0
+1762712347748,289,Buscar CEP (via buscar-cep),200,true,Thread Group 49-1,2468,50,50,144,0
+1762712348366,314,Load Home Page,200,true,Thread Group 49-1,1643,50,50,188,0
+1762712348780,211,Buscar CEP (via buscar-cep),200,true,Thread Group 49-1,2218,50,50,105,0
+1762712349410,291,Load Home Page,200,true,Thread Group 50-1,3278,50,50,174,0
+1762712349793,476,Buscar CEP (via buscar-cep),200,true,Thread Group 50-1,2245,50,50,238,0
+1762712350556,346,Load Home Page,200,true,Thread Group 50-1,2866,50,50,207,0
+1762712350889,273,Buscar CEP (via buscar-cep),200,true,Thread Group 50-1,2034,50,50,136,0
+1762712351407,136,Load Home Page,200,true,Thread Group 50-1,2751,50,50,81,0
+1762712351828,224,Buscar CEP (via buscar-cep),200,true,Thread Group 50-1,1374,50,50,112,0
+1762712352405,181,Load Home Page,200,true,Thread Group 50-1,1502,50,50,108,0
+1762712352848,484,Buscar CEP (via buscar-cep),200,true,Thread Group 50-1,1400,50,50,242,0
+1762712353524,204,Load Home Page,200,true,Thread Group 50-1,3885,50,50,122,0
+1762712353908,277,Buscar CEP (via buscar-cep),200,true,Thread Group 50-1,2037,50,50,138,0
+1762712354461,211,Load Home Page,200,true,Thread Group 50-1,4057,50,50,126,0
+1762712354914,128,Buscar CEP (via buscar-cep),200,true,Thread Group 50-1,1736,50,50,64,0
+1762712355520,156,Load Home Page,200,true,Thread Group 50-1,2010,50,50,93,0
+1762712355867,466,Buscar CEP (via buscar-cep),200,true,Thread Group 50-1,2077,50,50,233,0
+1762712356503,265,Load Home Page,200,true,Thread Group 50-1,3772,50,50,159,0
+1762712356960,502,Buscar CEP (via buscar-cep),200,true,Thread Group 50-1,1075,50,50,251,0
+1762712357488,233,Load Home Page,200,true,Thread Group 50-1,3699,50,50,139,0
+1762712357671,191,Buscar CEP (via buscar-cep),200,true,Thread Group 50-1,834,50,50,95,0
+1762712358381,234,Load Home Page,200,true,Thread Group 50-1,3917,50,50,140,0
+1762712358581,475,Buscar CEP (via buscar-cep),200,true,Thread Group 50-1,994,50,50,237,0

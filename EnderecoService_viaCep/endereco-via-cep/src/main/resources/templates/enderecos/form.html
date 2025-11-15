@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head th:replace="fragments/header :: head (~{::body})">
+    <title>Formulário de Endereço</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+<div th:insert="fragments/header :: header"></div>
+
+<div class="card shadow-sm">
+  <div class="card-body">
+    <h2 class="h4 mb-3" th:text="${endereco.id} == null ? 'Novo Endereço' : 'Editar Endereço'"></h2>
+
+    <form th:action="@{/enderecos/salvar}" th:object="${endereco}" method="post" class="row g-3">
+      <input type="hidden" th:field="*{id}" />
+
+      <div class="col-md-3">
+        <label for="cep" class="form-label fw-semibold">CEP</label>
+        <input th:field="*{cep}" id="cep" class="form-control" placeholder="00000-000"/>
+        <small class="text-danger" th:if="${#fields.hasErrors('cep')}" th:errors="*{cep}"></small>
+        <small id="cep-msg" class="text-muted"></small>
+      </div>
+
+      <div class="col-md-6">
+        <label class="form-label fw-semibold">Logradouro</label>
+        <input th:field="*{logradouro}" class="form-control"/>
+      </div>
+
+      <div class="col-md-3">
+        <label class="form-label fw-semibold">Número</label>
+        <input th:field="*{numero}" class="form-control"/>
+      </div>
+
+      <div class="col-md-4">
+        <label class="form-label fw-semibold">Bairro</label>
+        <input th:field="*{bairro}" class="form-control"/>
+        <small class="text-danger" th:if="${#fields.hasErrors('bairro')}" th:errors="*{bairro}"></small>
+      </div>
+
+      <div class="col-md-4">
+        <label class="form-label fw-semibold">Cidade</label>
+        <input th:field="*{localidade}" class="form-control"/>
+      </div>
+
+      <div class="col-md-2">
+        <label class="form-label fw-semibold">UF</label>
+        <input th:field="*{uf}" class="form-control" maxlength="2"/>
+      </div>
+
+      <div class="col-md-12">
+        <label class="form-label fw-semibold">Complemento</label>
+        <input th:field="*{complemento}" class="form-control"/>
+      </div>
+
+      <div class="col-12 d-flex gap-2">
+        <button class="btn btn-primary">Salvar</button>
+        <a href="/enderecos" class="btn btn-secondary">Cancelar</a>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+$(function(){
+  $('#cep').on('blur', function(){
+    const cep = $(this).val();
+    if (!cep) return;
+    $.get('/enderecos/buscar-cep', {cep})
+      .done(data=>{
+        if(data.erro){ $('#cep-msg').text('CEP não encontrado'); return; }
+        $('#logradouro').val(data.logradouro);
+        $('#bairro').val(data.bairro);
+        $('#localidade').val(data.localidade);
+        $('#uf').val(data.uf);
+        $('#complemento').val(data.complemento);
+        $('#cep-msg').text('Endereço carregado com sucesso!');
+      })
+      .fail(()=> $('#cep-msg').text('Erro ao consultar CEP'));
+  });
+});
+</script>
+
+<div th:insert="fragments/footer :: footer"></div>
+</body>
+</html>

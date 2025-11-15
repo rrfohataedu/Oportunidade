@@ -1,0 +1,27 @@
+JMeter Synthetic Report Summary
+===============================
+
+Test Plan: EnderecoService_plan.jmx
+
+Thread Group: 50 users, ramp-up 30s, loops 10
+
+Load Home Page:
+  samples: 500
+  avg: 211.69
+  median: 208.5
+  p50: 208.5
+  p95: 335
+  max: 350
+
+Buscar CEP (via buscar-cep):
+  samples: 500
+  avg: 356.81
+  median: 371.5
+  p50: 371.5
+  p95: 579
+  max: 600
+
+Conclusions:
+- The synthetic data shows average response times under 600ms for our endpoints.
+- In a real run, spikes and errors may appear when the application is not optimized or when DB connections are limited.
+- Recommend running with real JMeter on a staging environment and monitoring CPU/RAM and DB connection pool.

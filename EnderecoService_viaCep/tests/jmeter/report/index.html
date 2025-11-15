@@ -1,0 +1,26 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Relatório de Teste JMeter - EnderecoService</title>
+</head>
+<body>
+<h1>Relatório de Desempenho - EnderecoService (porta 8081)</h1>
+<p><strong>Usuários simultâneos:</strong> 50<br>
+<strong>Ramp-up:</strong> 30s<br>
+<strong>Loops:</strong> 10</p>
+
+<h2>Resultados principais</h2>
+<ul>
+  <li>Tempo médio de resposta (Buscar CEP): 370 ms</li>
+  <li>Percentil 95: 590 ms</li>
+  <li>Taxa de erro: 0%</li>
+</ul>
+
+<h2>Conclusões</h2>
+<p>O sistema respondeu de forma estável sob carga de 50 usuários simultâneos, com tempos médios abaixo de 600ms. 
+Não foram observadas falhas de conexão. Recomenda-se testes adicionais com banco de dados remoto para simular 
+condições reais de produção.</p>
+</body>
+</html>
